@@ -1,0 +1,4 @@
+[12-25 15:53:10] start commit=cfabcb3 diff=[] | swap: total = 2048.00M  used = 537.69M  free = 1510.31M  (encrypted) | load: { 2.80 2.86 2.75 } | Now drawing from 'AC Power'
+[context] n2560-c3-b16-p2048-rolling-r0: exit 0
+[12-25 16:04:55] done 16:3:2048 | swap: total = 2048.00M  used = 843.25M  free = 1204.75M  (encrypted) | load: { 3.06 2.63 2.60 } | Now drawing from 'AC Power'
+[12-25 16:04:55] end | swap: total = 2048.00M  used = 843.25M  free = 1204.75M  (encrypted) | load: { 3.06 2.63 2.60 } | Now drawing from 'AC Power'

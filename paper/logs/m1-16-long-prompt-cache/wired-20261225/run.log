@@ -1,0 +1,29 @@
+[12-25 15:04:53] start A commit=cfabcb3 | swap: total = 2048.00M  used = 577.69M  free = 1470.31M  (encrypted) | load: { 2.79 2.87 2.74 } | Now drawing from 'AC Power'
+[context] n640-c7.5-b16-r0: exit 0
+[12-25 15:07:21] A done 7.5:off | swap: total = 2048.00M  used = 577.69M  free = 1470.31M  (encrypted) | load: { 2.71 2.78 2.72 } | Now drawing from 'AC Power'
+[context] n640-c7.5-b16-w-r0: exit 0
+[12-25 15:10:09] A done 7.5:on | swap: total = 2048.00M  used = 569.69M  free = 1478.31M  (encrypted) | load: { 2.16 2.60 2.66 } | Now drawing from 'AC Power'
+[context] n640-c7.5-b16-w-r0: exit 0
+[12-25 15:12:57] A done 7.5:on | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 3.01 2.64 2.66 } | Now drawing from 'AC Power'
+[context] n640-c7.5-b16-r0: exit 0
+[12-25 15:15:45] A done 7.5:off | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 2.58 2.66 2.66 } | Now drawing from 'AC Power'
+[context] n640-c4-b16-w-r0: exit 0
+[12-25 15:17:53] A done 4:on | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 2.70 2.78 2.71 } | Now drawing from 'AC Power'
+[12-25 15:18:13] start B | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 2.44 2.72 2.69 } | Now drawing from 'AC Power'
+[sweep] c9-r0: exit 0
+[12-25 15:19:22] B done 0:off | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 3.83 3.12 2.85 } | Now drawing from 'AC Power'
+[sweep] c9-r0-w0: exit 0
+[12-25 15:20:46] B done 0:on | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 3.23 3.11 2.87 } | Now drawing from 'AC Power'
+[sweep] c9-r0-read: exit 0
+[12-25 15:21:53] B done 1:off | swap: total = 2048.00M  used = 553.69M  free = 1494.31M  (encrypted) | load: { 3.25 3.14 2.90 } | Now drawing from 'AC Power'
+[sweep] c9-r0-w0-read: exit 0
+[12-25 15:23:00] B done 1:on | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 3.62 3.25 2.95 } | Now drawing from 'AC Power'
+[sweep] c9-r0-w0-read: exit 0
+[12-25 15:24:07] B done 1:on | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 3.27 3.21 2.96 } | Now drawing from 'AC Power'
+[sweep] c9-r0-read: exit 0
+[12-25 15:25:14] B done 1:off | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 3.07 3.17 2.96 } | Now drawing from 'AC Power'
+[sweep] c9-r0-w0: exit 0
+[12-25 15:26:38] B done 0:on | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 2.52 2.96 2.90 } | Now drawing from 'AC Power'
+[sweep] c9-r0: exit 0
+[12-25 15:28:02] B done 0:off | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 4.83 3.53 3.11 } | Now drawing from 'AC Power'
+[12-25 15:28:17] end | swap: total = 2048.00M  used = 545.69M  free = 1502.31M  (encrypted) | load: { 4.12 3.44 3.09 } | Now drawing from 'AC Power'

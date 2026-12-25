@@ -1,0 +1,6 @@
+[12-25 16:05:15] start commit=cfabcb3 | swap: total = 2048.00M  used = 843.25M  free = 1204.75M  (encrypted) | load: { 2.62 2.55 2.57 } | Now drawing from 'AC Power'
+[context] n640-c7.5-b16-r0: exit 0
+[12-25 16:12:51] done 7.5 | swap: total = 2048.00M  used = 715.19M  free = 1332.81M  (encrypted) | load: { 2.88 2.87 2.69 } | Now drawing from 'AC Power'
+[context] n640-c4-b16-r0: exit 0
+[12-25 16:18:38] done 4 | swap: total = 2048.00M  used = 699.19M  free = 1348.81M  (encrypted) | load: { 4.00 3.56 3.06 } | Now drawing from 'AC Power'
+[12-25 16:18:58] end | swap: total = 2048.00M  used = 699.19M  free = 1348.81M  (encrypted) | load: { 4.04 3.60 3.09 } | Now drawing from 'AC Power'

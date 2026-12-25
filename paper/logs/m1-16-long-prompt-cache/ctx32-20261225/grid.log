@@ -1,0 +1,10 @@
+[12-25 12:40:39] start arms=[16:3 16:2 8:3:2048 8:2:2048] commit=cfabcb3 | swap: total = 2048.00M  used = 397.94M  free = 1650.06M  (encrypted) | load: { 2.75 2.54 2.60 } | Now drawing from 'AC Power'
+[context] n2560-c3-b16-r0: exit 0
+[12-25 12:50:10] done 16:3 | swap: total = 1024.00M  used = 706.12M  free = 317.88M  (encrypted) | load: { 3.33 2.75 2.65 } | Now drawing from 'AC Power'
+[context] n2560-c2-b16-r0: exit 0
+[12-25 12:59:58] done 16:2 | swap: total = 1024.00M  used = 698.12M  free = 325.88M  (encrypted) | load: { 2.50 2.71 2.70 } | Now drawing from 'AC Power'
+[context] n2560-c3-b8-p2048-r0: exit 0
+[12-25 13:12:30] done 8:3:2048 | swap: total = 1024.00M  used = 682.12M  free = 341.88M  (encrypted) | load: { 3.03 2.91 2.85 } | Now drawing from 'AC Power'
+[context] n2560-c2-b8-p2048-r0: exit 0
+[12-25 13:24:27] done 8:2:2048 | swap: total = 1024.00M  used = 658.12M  free = 365.88M  (encrypted) | load: { 2.70 2.87 2.85 } | Now drawing from 'AC Power'
+[12-25 13:24:57] end | swap: total = 1024.00M  used = 658.12M  free = 365.88M  (encrypted) | load: { 2.53 2.81 2.83 } | Now drawing from 'AC Power'
