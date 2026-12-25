@@ -1,0 +1,8 @@
+[12-25 18:52:21] start p1 cache 9 order [off read spin] tokens 256 timed 300 idle 150 | swap used 579.19M | load { 1.94 1.81 1.88 } | AC Power | lid closed No | busiest process: 99.6 spotlightknowledged
+[12-25 18:54:51] arm off begin | swap used 579.19M | load { 1.57 1.70 1.82 } | AC Power | lid closed No | busiest process: 100.0 spotlightknowledged
+[12-25 19:04:00] arm off exit 0 | swap used 571.19M | load { 2.58 2.46 2.18 } | AC Power | lid closed No | busiest process: 55.9 CGPDFService
+[12-25 19:04:45] arm read begin | swap used 571.19M | load { 2.30 2.40 2.17 } | AC Power | lid closed No | busiest process: 100.0 spotlightknowledged
+[12-25 19:12:08] arm read exit 0 | swap used 571.19M | load { 2.06 2.08 2.10 } | AC Power | lid closed No | busiest process: 93.1 spotlightknowledged
+[12-25 19:12:53] arm spin begin | swap used 571.19M | load { 1.86 2.02 2.08 } | AC Power | lid closed No | busiest process: 100.0 spotlightknowledged
+[12-25 19:20:21] arm spin exit 0 | swap used 571.19M | load { 2.84 2.68 2.40 } | AC Power | lid closed No | busiest process: 99.6 spotlightknowledged
+[12-25 19:21:06] end | swap used 571.19M | load { 2.34 2.56 2.37 } | AC Power | lid closed No | busiest process: 100.0 spotlightknowledged

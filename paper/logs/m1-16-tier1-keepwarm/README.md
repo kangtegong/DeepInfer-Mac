@@ -39,6 +39,9 @@ Notes on the raw files:
 - The chassis temperature is the battery sensor's. Fan speed is not recorded (it needs root here).
 - macOS's `mediaanalysisd` was running at background priority through the Tier 1 runs, `kw-r1`, `kw-r2` and most of
   `kw-long` (0.8 to 1.8 cores at the start and end of each). It was idle at the start and end of `kw-r3`.
+- A Spotlight daemon (`spotlightknowledged`) started at about 18:08, during the keep-warm arm of `kw-long`, and used
+  about 0.6 core on average over its first 45 minutes. It may have been busy during the rest of `kw-long` and during
+  `kw-r3`. The logs of these runs recorded only `mediaanalysisd`; I saw the daemon at 18:52.
 - Swap in use was 643.19M before the first run and 579.19M after the last. It did not grow during any run. The first
   Tier 1 log has a formatting slip in its swap field; the neighbouring logs give the value.
 - In the `.log` files the home directory is written as `~`.
