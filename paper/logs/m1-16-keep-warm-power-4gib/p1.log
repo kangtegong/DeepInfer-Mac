@@ -1,0 +1,8 @@
+[12-25 21:11:39] start p1 cache 4 order [off read spin] tokens 256 timed 300 idle 150 | swap used 335.62M | load { 2.78 3.05 3.16 } | AC Power | lid closed No | busiest process: 75.9 mediaanalysisd
+[12-25 21:14:09] arm off begin | swap used 335.62M | load { 2.50 2.76 3.02 } | AC Power | lid closed No | busiest process: 87.0 mediaanalysisd
+[12-25 21:23:09] arm off exit 0 | swap used 335.62M | load { 2.17 2.21 2.56 } | AC Power | lid closed No | busiest process: 99.3 spotlightknowledged
+[12-25 21:23:54] arm read begin | swap used 335.62M | load { 1.75 2.10 2.50 } | AC Power | lid closed No | busiest process: 100.0 spotlightknowledged
+[12-25 21:32:52] arm read exit 0 | swap used 335.62M | load { 1.27 1.76 2.15 } | AC Power | lid closed No | busiest process: 32.2 other
+[12-25 21:33:37] arm spin begin | swap used 335.62M | load { 1.54 1.76 2.13 } | AC Power | lid closed No | busiest process: 60.3 mediaanalysisd
+[12-25 21:42:44] arm spin exit 0 | swap used 335.62M | load { 3.54 3.02 2.57 } | AC Power | lid closed No | busiest process: 169.5 mediaanalysisd
+[12-25 21:43:29] end | swap used 335.62M | load { 2.72 2.86 2.54 } | AC Power | lid closed No | busiest process: 137.2 mediaanalysisd
