@@ -1,0 +1,3252 @@
+{
+  "timestamp": "2026-12-25T18:13:50+0900",
+  "cycles": 200,
+  "elapsed_s": 1411.32,
+  "regime2_sustained_stage": {
+    "thermal_slack_rest": {
+      "keep_warm": false,
+      "cycles": 200,
+      "wait_window_s": 1.6,
+      "flops_per_active_burst_tflop": 2.899,
+      "first4_mean_active_s": 1.5369,
+      "steady_second_half_mean_active_s": 1.6062,
+      "last8_mean_active_s": 1.6247,
+      "steady_second_half_tflops": 1.805,
+      "last8_tflops": 1.784,
+      "mean_duty_cycle_u": 0.501,
+      "temp_start_c": 31.65,
+      "temp_end_c": 32.95,
+      "temp_max_c": 32.95,
+      "temp_delta_c": 1.3,
+      "nominal_pct": 100.0,
+      "fair_or_higher_pct": 0.0,
+      "trace": [
+        {
+          "cycle": 0,
+          "active_s": 1.5342,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 1,
+          "active_s": 1.5436,
+          "active_tflops": 1.878,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 2,
+          "active_s": 1.5295,
+          "active_tflops": 1.895,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 3,
+          "active_s": 1.5403,
+          "active_tflops": 1.882,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 4,
+          "active_s": 1.5382,
+          "active_tflops": 1.885,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 5,
+          "active_s": 1.5443,
+          "active_tflops": 1.877,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 6,
+          "active_s": 1.5317,
+          "active_tflops": 1.893,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 7,
+          "active_s": 1.5459,
+          "active_tflops": 1.875,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 8,
+          "active_s": 1.5383,
+          "active_tflops": 1.885,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 9,
+          "active_s": 1.5388,
+          "active_tflops": 1.884,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 10,
+          "active_s": 1.5393,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 11,
+          "active_s": 1.5464,
+          "active_tflops": 1.875,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 12,
+          "active_s": 1.531,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 13,
+          "active_s": 1.545,
+          "active_tflops": 1.877,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 14,
+          "active_s": 1.5425,
+          "active_tflops": 1.879,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 15,
+          "active_s": 1.5396,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 16,
+          "active_s": 1.5303,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 17,
+          "active_s": 1.5506,
+          "active_tflops": 1.87,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 18,
+          "active_s": 1.6728,
+          "active_tflops": 1.733,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 19,
+          "active_s": 1.5579,
+          "active_tflops": 1.861,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 20,
+          "active_s": 1.5425,
+          "active_tflops": 1.88,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 21,
+          "active_s": 1.5557,
+          "active_tflops": 1.864,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 22,
+          "active_s": 1.6833,
+          "active_tflops": 1.722,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 23,
+          "active_s": 1.6728,
+          "active_tflops": 1.733,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 24,
+          "active_s": 1.5282,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 25,
+          "active_s": 1.5382,
+          "active_tflops": 1.885,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 26,
+          "active_s": 1.5342,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 27,
+          "active_s": 1.5338,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 28,
+          "active_s": 1.5307,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 29,
+          "active_s": 1.537,
+          "active_tflops": 1.886,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 30,
+          "active_s": 1.5303,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 31,
+          "active_s": 1.5366,
+          "active_tflops": 1.887,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 32,
+          "active_s": 1.531,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 33,
+          "active_s": 1.5354,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 34,
+          "active_s": 1.5268,
+          "active_tflops": 1.899,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 35,
+          "active_s": 1.5425,
+          "active_tflops": 1.879,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 36,
+          "active_s": 1.5289,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 37,
+          "active_s": 1.541,
+          "active_tflops": 1.881,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.45
+        },
+        {
+          "cycle": 38,
+          "active_s": 1.5277,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 39,
+          "active_s": 1.5387,
+          "active_tflops": 1.884,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 40,
+          "active_s": 1.5271,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 41,
+          "active_s": 1.5406,
+          "active_tflops": 1.882,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 42,
+          "active_s": 1.5284,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 43,
+          "active_s": 1.5373,
+          "active_tflops": 1.886,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 44,
+          "active_s": 1.5307,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 45,
+          "active_s": 1.5354,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 46,
+          "active_s": 1.5297,
+          "active_tflops": 1.895,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 47,
+          "active_s": 1.5357,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 48,
+          "active_s": 1.5283,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 49,
+          "active_s": 1.5349,
+          "active_tflops": 1.889,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 50,
+          "active_s": 1.5289,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 51,
+          "active_s": 1.5411,
+          "active_tflops": 1.881,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 52,
+          "active_s": 1.5277,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 53,
+          "active_s": 1.534,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 54,
+          "active_s": 1.5293,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 55,
+          "active_s": 1.5358,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.55
+        },
+        {
+          "cycle": 56,
+          "active_s": 1.5307,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 57,
+          "active_s": 1.5308,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 58,
+          "active_s": 1.5298,
+          "active_tflops": 1.895,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 59,
+          "active_s": 1.5349,
+          "active_tflops": 1.889,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 60,
+          "active_s": 1.5282,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 61,
+          "active_s": 1.5375,
+          "active_tflops": 1.886,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 62,
+          "active_s": 1.5295,
+          "active_tflops": 1.895,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 63,
+          "active_s": 1.5392,
+          "active_tflops": 1.884,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 64,
+          "active_s": 1.5284,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 65,
+          "active_s": 1.5288,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 66,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 67,
+          "active_s": 1.5398,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 68,
+          "active_s": 1.5285,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 69,
+          "active_s": 1.5338,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 70,
+          "active_s": 1.5276,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 71,
+          "active_s": 1.5351,
+          "active_tflops": 1.889,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 72,
+          "active_s": 1.5278,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 73,
+          "active_s": 1.5354,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.85
+        },
+        {
+          "cycle": 74,
+          "active_s": 1.5309,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 75,
+          "active_s": 1.5393,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 76,
+          "active_s": 1.5285,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 77,
+          "active_s": 1.5341,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 78,
+          "active_s": 1.5285,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 79,
+          "active_s": 1.5404,
+          "active_tflops": 1.882,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 80,
+          "active_s": 1.5294,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 81,
+          "active_s": 1.5337,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 82,
+          "active_s": 1.5286,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 83,
+          "active_s": 1.5349,
+          "active_tflops": 1.889,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 84,
+          "active_s": 1.5292,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 85,
+          "active_s": 1.5379,
+          "active_tflops": 1.885,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 86,
+          "active_s": 1.5279,
+          "active_tflops": 1.898,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 87,
+          "active_s": 1.5393,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 88,
+          "active_s": 1.5284,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 89,
+          "active_s": 1.5343,
+          "active_tflops": 1.89,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 90,
+          "active_s": 1.5279,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 91,
+          "active_s": 1.5388,
+          "active_tflops": 1.884,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 92,
+          "active_s": 1.5292,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 93,
+          "active_s": 1.5398,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 31.95
+        },
+        {
+          "cycle": 94,
+          "active_s": 1.529,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 95,
+          "active_s": 1.5369,
+          "active_tflops": 1.886,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 96,
+          "active_s": 1.5308,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 97,
+          "active_s": 1.5313,
+          "active_tflops": 1.893,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 98,
+          "active_s": 1.5282,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 99,
+          "active_s": 1.5356,
+          "active_tflops": 1.888,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 100,
+          "active_s": 1.5308,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 101,
+          "active_s": 1.5376,
+          "active_tflops": 1.886,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 102,
+          "active_s": 1.528,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 103,
+          "active_s": 1.5392,
+          "active_tflops": 1.883,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 104,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 105,
+          "active_s": 1.5294,
+          "active_tflops": 1.896,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 106,
+          "active_s": 1.5308,
+          "active_tflops": 1.894,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 107,
+          "active_s": 1.5528,
+          "active_tflops": 1.867,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 108,
+          "active_s": 1.6882,
+          "active_tflops": 1.717,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 109,
+          "active_s": 1.685,
+          "active_tflops": 1.721,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 110,
+          "active_s": 1.5425,
+          "active_tflops": 1.879,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 111,
+          "active_s": 1.5535,
+          "active_tflops": 1.866,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.15
+        },
+        {
+          "cycle": 112,
+          "active_s": 1.6905,
+          "active_tflops": 1.715,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 113,
+          "active_s": 1.5564,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 114,
+          "active_s": 1.5507,
+          "active_tflops": 1.87,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 115,
+          "active_s": 1.5634,
+          "active_tflops": 1.854,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 116,
+          "active_s": 1.5446,
+          "active_tflops": 1.877,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 117,
+          "active_s": 1.5547,
+          "active_tflops": 1.865,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 118,
+          "active_s": 1.542,
+          "active_tflops": 1.88,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 119,
+          "active_s": 1.5583,
+          "active_tflops": 1.86,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 120,
+          "active_s": 1.6836,
+          "active_tflops": 1.722,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 121,
+          "active_s": 1.562,
+          "active_tflops": 1.856,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 122,
+          "active_s": 1.6879,
+          "active_tflops": 1.718,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 123,
+          "active_s": 1.5573,
+          "active_tflops": 1.862,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 124,
+          "active_s": 1.6868,
+          "active_tflops": 1.719,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 125,
+          "active_s": 1.556,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 126,
+          "active_s": 1.6901,
+          "active_tflops": 1.715,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 127,
+          "active_s": 1.6951,
+          "active_tflops": 1.71,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 128,
+          "active_s": 1.6773,
+          "active_tflops": 1.728,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 129,
+          "active_s": 1.5656,
+          "active_tflops": 1.852,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.25
+        },
+        {
+          "cycle": 130,
+          "active_s": 1.671,
+          "active_tflops": 1.735,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 131,
+          "active_s": 1.5613,
+          "active_tflops": 1.857,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 132,
+          "active_s": 1.693,
+          "active_tflops": 1.712,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 133,
+          "active_s": 1.5591,
+          "active_tflops": 1.859,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 134,
+          "active_s": 1.6731,
+          "active_tflops": 1.733,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 135,
+          "active_s": 1.5562,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 136,
+          "active_s": 1.674,
+          "active_tflops": 1.732,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 137,
+          "active_s": 1.5579,
+          "active_tflops": 1.861,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 138,
+          "active_s": 1.6761,
+          "active_tflops": 1.73,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 139,
+          "active_s": 1.5528,
+          "active_tflops": 1.867,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 140,
+          "active_s": 1.6763,
+          "active_tflops": 1.729,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 141,
+          "active_s": 1.5586,
+          "active_tflops": 1.86,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 142,
+          "active_s": 1.6627,
+          "active_tflops": 1.744,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 143,
+          "active_s": 1.5563,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 144,
+          "active_s": 1.6563,
+          "active_tflops": 1.75,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 145,
+          "active_s": 1.5574,
+          "active_tflops": 1.862,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 146,
+          "active_s": 1.6849,
+          "active_tflops": 1.721,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 147,
+          "active_s": 1.5564,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 148,
+          "active_s": 1.6929,
+          "active_tflops": 1.713,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 149,
+          "active_s": 1.5651,
+          "active_tflops": 1.852,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.45
+        },
+        {
+          "cycle": 150,
+          "active_s": 1.6927,
+          "active_tflops": 1.713,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 151,
+          "active_s": 1.5645,
+          "active_tflops": 1.853,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 152,
+          "active_s": 1.6741,
+          "active_tflops": 1.732,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 153,
+          "active_s": 1.5552,
+          "active_tflops": 1.864,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 154,
+          "active_s": 1.5476,
+          "active_tflops": 1.873,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 155,
+          "active_s": 1.6831,
+          "active_tflops": 1.722,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 156,
+          "active_s": 1.6758,
+          "active_tflops": 1.73,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 157,
+          "active_s": 1.5531,
+          "active_tflops": 1.867,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 158,
+          "active_s": 1.6741,
+          "active_tflops": 1.732,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 159,
+          "active_s": 1.56,
+          "active_tflops": 1.858,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 160,
+          "active_s": 1.6693,
+          "active_tflops": 1.737,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 161,
+          "active_s": 1.6676,
+          "active_tflops": 1.738,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 162,
+          "active_s": 1.6786,
+          "active_tflops": 1.727,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 163,
+          "active_s": 1.5574,
+          "active_tflops": 1.861,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 164,
+          "active_s": 1.6899,
+          "active_tflops": 1.716,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 165,
+          "active_s": 1.5547,
+          "active_tflops": 1.865,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 166,
+          "active_s": 1.6859,
+          "active_tflops": 1.72,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 167,
+          "active_s": 1.5645,
+          "active_tflops": 1.853,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.65
+        },
+        {
+          "cycle": 168,
+          "active_s": 1.6258,
+          "active_tflops": 1.783,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 169,
+          "active_s": 1.5598,
+          "active_tflops": 1.859,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 170,
+          "active_s": 1.636,
+          "active_tflops": 1.772,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 171,
+          "active_s": 1.5544,
+          "active_tflops": 1.865,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 172,
+          "active_s": 1.5471,
+          "active_tflops": 1.874,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 173,
+          "active_s": 1.5578,
+          "active_tflops": 1.861,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 174,
+          "active_s": 1.5418,
+          "active_tflops": 1.88,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 175,
+          "active_s": 1.5574,
+          "active_tflops": 1.861,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 176,
+          "active_s": 1.5446,
+          "active_tflops": 1.877,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 177,
+          "active_s": 1.552,
+          "active_tflops": 1.868,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 178,
+          "active_s": 1.5497,
+          "active_tflops": 1.871,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 179,
+          "active_s": 1.5564,
+          "active_tflops": 1.863,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 180,
+          "active_s": 1.6499,
+          "active_tflops": 1.757,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 181,
+          "active_s": 1.5542,
+          "active_tflops": 1.865,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 182,
+          "active_s": 1.681,
+          "active_tflops": 1.725,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 183,
+          "active_s": 1.5628,
+          "active_tflops": 1.855,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 184,
+          "active_s": 1.6772,
+          "active_tflops": 1.729,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 185,
+          "active_s": 1.5679,
+          "active_tflops": 1.849,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.85
+        },
+        {
+          "cycle": 186,
+          "active_s": 1.689,
+          "active_tflops": 1.716,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 187,
+          "active_s": 1.6874,
+          "active_tflops": 1.718,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 188,
+          "active_s": 1.6928,
+          "active_tflops": 1.713,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 189,
+          "active_s": 1.5658,
+          "active_tflops": 1.852,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 190,
+          "active_s": 1.6963,
+          "active_tflops": 1.709,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 191,
+          "active_s": 1.5622,
+          "active_tflops": 1.856,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 192,
+          "active_s": 1.6861,
+          "active_tflops": 1.719,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 193,
+          "active_s": 1.5608,
+          "active_tflops": 1.857,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 194,
+          "active_s": 1.6818,
+          "active_tflops": 1.724,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 195,
+          "active_s": 1.5619,
+          "active_tflops": 1.856,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 196,
+          "active_s": 1.6967,
+          "active_tflops": 1.709,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 197,
+          "active_s": 1.5613,
+          "active_tflops": 1.857,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        },
+        {
+          "cycle": 198,
+          "active_s": 1.6897,
+          "active_tflops": 1.716,
+          "spin_iters": 0,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 199,
+          "active_s": 1.5594,
+          "active_tflops": 1.859,
+          "spin_iters": 0,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 32.95
+        }
+      ]
+    },
+    "minimesh_gpu_keep_warm": {
+      "keep_warm": true,
+      "cycles": 200,
+      "wait_window_s": 1.6,
+      "flops_per_active_burst_tflop": 2.899,
+      "first4_mean_active_s": 1.6135,
+      "steady_second_half_mean_active_s": 1.5787,
+      "last8_mean_active_s": 1.6465,
+      "steady_second_half_tflops": 1.836,
+      "last8_tflops": 1.761,
+      "mean_duty_cycle_u": 0.497,
+      "temp_start_c": 33.15,
+      "temp_end_c": 36.35,
+      "temp_max_c": 36.35,
+      "temp_delta_c": 3.2,
+      "nominal_pct": 100.0,
+      "fair_or_higher_pct": 0.0,
+      "trace": [
+        {
+          "cycle": 0,
+          "active_s": 1.5464,
+          "active_tflops": 1.875,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 1,
+          "active_s": 1.6814,
+          "active_tflops": 1.724,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 2,
+          "active_s": 1.6771,
+          "active_tflops": 1.729,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 3,
+          "active_s": 1.549,
+          "active_tflops": 1.872,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 4,
+          "active_s": 1.6847,
+          "active_tflops": 1.721,
+          "spin_iters": 170,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 5,
+          "active_s": 1.5506,
+          "active_tflops": 1.87,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 6,
+          "active_s": 1.692,
+          "active_tflops": 1.713,
+          "spin_iters": 170,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 7,
+          "active_s": 1.5574,
+          "active_tflops": 1.861,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 8,
+          "active_s": 1.6905,
+          "active_tflops": 1.715,
+          "spin_iters": 170,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 9,
+          "active_s": 1.5546,
+          "active_tflops": 1.865,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 10,
+          "active_s": 1.6851,
+          "active_tflops": 1.72,
+          "spin_iters": 170,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 11,
+          "active_s": 1.5441,
+          "active_tflops": 1.878,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 12,
+          "active_s": 1.6826,
+          "active_tflops": 1.723,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 13,
+          "active_s": 1.546,
+          "active_tflops": 1.875,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 14,
+          "active_s": 1.6853,
+          "active_tflops": 1.72,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 15,
+          "active_s": 1.5441,
+          "active_tflops": 1.878,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.15
+        },
+        {
+          "cycle": 16,
+          "active_s": 1.6883,
+          "active_tflops": 1.717,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 17,
+          "active_s": 1.5511,
+          "active_tflops": 1.869,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 18,
+          "active_s": 1.6939,
+          "active_tflops": 1.711,
+          "spin_iters": 170,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 19,
+          "active_s": 1.5453,
+          "active_tflops": 1.876,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 20,
+          "active_s": 1.6778,
+          "active_tflops": 1.728,
+          "spin_iters": 154,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 21,
+          "active_s": 1.7843,
+          "active_tflops": 1.625,
+          "spin_iters": 138,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 22,
+          "active_s": 1.9157,
+          "active_tflops": 1.513,
+          "spin_iters": 137,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 23,
+          "active_s": 1.7869,
+          "active_tflops": 1.622,
+          "spin_iters": 137,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 24,
+          "active_s": 1.903,
+          "active_tflops": 1.523,
+          "spin_iters": 136,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 25,
+          "active_s": 1.7681,
+          "active_tflops": 1.64,
+          "spin_iters": 143,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 26,
+          "active_s": 1.673,
+          "active_tflops": 1.733,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 27,
+          "active_s": 1.6551,
+          "active_tflops": 1.752,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 28,
+          "active_s": 1.5335,
+          "active_tflops": 1.891,
+          "spin_iters": 174,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 29,
+          "active_s": 1.5257,
+          "active_tflops": 1.9,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 30,
+          "active_s": 1.5302,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 31,
+          "active_s": 1.5254,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 32,
+          "active_s": 1.5282,
+          "active_tflops": 1.897,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 33,
+          "active_s": 1.5254,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.05
+        },
+        {
+          "cycle": 34,
+          "active_s": 1.5299,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 35,
+          "active_s": 1.5253,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 36,
+          "active_s": 1.5312,
+          "active_tflops": 1.893,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 37,
+          "active_s": 1.5245,
+          "active_tflops": 1.902,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 38,
+          "active_s": 1.5298,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 39,
+          "active_s": 1.5251,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 40,
+          "active_s": 1.5296,
+          "active_tflops": 1.895,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 41,
+          "active_s": 1.524,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 42,
+          "active_s": 1.531,
+          "active_tflops": 1.894,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 43,
+          "active_s": 1.5254,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 44,
+          "active_s": 1.5296,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 45,
+          "active_s": 1.5251,
+          "active_tflops": 1.901,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 46,
+          "active_s": 1.5286,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 47,
+          "active_s": 1.5253,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 48,
+          "active_s": 1.5293,
+          "active_tflops": 1.896,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 49,
+          "active_s": 1.5244,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 50,
+          "active_s": 1.5296,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 51,
+          "active_s": 1.5249,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 52,
+          "active_s": 1.5276,
+          "active_tflops": 1.898,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 53,
+          "active_s": 1.5249,
+          "active_tflops": 1.901,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 33.55
+        },
+        {
+          "cycle": 54,
+          "active_s": 1.528,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 55,
+          "active_s": 1.5253,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 56,
+          "active_s": 1.5309,
+          "active_tflops": 1.894,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 57,
+          "active_s": 1.5245,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 58,
+          "active_s": 1.5314,
+          "active_tflops": 1.893,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 59,
+          "active_s": 1.5245,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 60,
+          "active_s": 1.5297,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 61,
+          "active_s": 1.5244,
+          "active_tflops": 1.902,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 62,
+          "active_s": 1.5302,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 63,
+          "active_s": 1.5249,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 64,
+          "active_s": 1.529,
+          "active_tflops": 1.896,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 65,
+          "active_s": 1.5244,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 66,
+          "active_s": 1.5295,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 67,
+          "active_s": 1.5245,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 68,
+          "active_s": 1.5293,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 69,
+          "active_s": 1.5243,
+          "active_tflops": 1.902,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 70,
+          "active_s": 1.5301,
+          "active_tflops": 1.895,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 71,
+          "active_s": 1.5255,
+          "active_tflops": 1.9,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.05
+        },
+        {
+          "cycle": 72,
+          "active_s": 1.5297,
+          "active_tflops": 1.895,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 73,
+          "active_s": 1.5249,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 74,
+          "active_s": 1.5304,
+          "active_tflops": 1.894,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 75,
+          "active_s": 1.5256,
+          "active_tflops": 1.9,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 76,
+          "active_s": 1.5288,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 77,
+          "active_s": 1.5252,
+          "active_tflops": 1.901,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 78,
+          "active_s": 1.5287,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 79,
+          "active_s": 1.5252,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 80,
+          "active_s": 1.5284,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 81,
+          "active_s": 1.5246,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 82,
+          "active_s": 1.529,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 83,
+          "active_s": 1.5236,
+          "active_tflops": 1.903,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 84,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 85,
+          "active_s": 1.5247,
+          "active_tflops": 1.901,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 86,
+          "active_s": 1.5283,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 87,
+          "active_s": 1.5248,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 88,
+          "active_s": 1.5278,
+          "active_tflops": 1.898,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 89,
+          "active_s": 1.5216,
+          "active_tflops": 1.905,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 90,
+          "active_s": 1.5255,
+          "active_tflops": 1.9,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 91,
+          "active_s": 1.5319,
+          "active_tflops": 1.893,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.45
+        },
+        {
+          "cycle": 92,
+          "active_s": 1.5243,
+          "active_tflops": 1.902,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 93,
+          "active_s": 1.5226,
+          "active_tflops": 1.904,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 94,
+          "active_s": 1.5247,
+          "active_tflops": 1.901,
+          "spin_iters": 174,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 95,
+          "active_s": 1.5207,
+          "active_tflops": 1.906,
+          "spin_iters": 174,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 96,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 97,
+          "active_s": 1.5287,
+          "active_tflops": 1.896,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 98,
+          "active_s": 1.5329,
+          "active_tflops": 1.891,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 99,
+          "active_s": 1.5301,
+          "active_tflops": 1.895,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 100,
+          "active_s": 1.5245,
+          "active_tflops": 1.902,
+          "spin_iters": 174,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 101,
+          "active_s": 1.5204,
+          "active_tflops": 1.907,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 102,
+          "active_s": 1.5264,
+          "active_tflops": 1.899,
+          "spin_iters": 174,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 103,
+          "active_s": 1.8301,
+          "active_tflops": 1.584,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 104,
+          "active_s": 1.5275,
+          "active_tflops": 1.898,
+          "spin_iters": 158,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 105,
+          "active_s": 1.6781,
+          "active_tflops": 1.728,
+          "spin_iters": 142,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 106,
+          "active_s": 1.6498,
+          "active_tflops": 1.757,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 107,
+          "active_s": 1.6211,
+          "active_tflops": 1.788,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 108,
+          "active_s": 1.5326,
+          "active_tflops": 1.892,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 109,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 34.85
+        },
+        {
+          "cycle": 110,
+          "active_s": 1.6585,
+          "active_tflops": 1.748,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 111,
+          "active_s": 1.6494,
+          "active_tflops": 1.758,
+          "spin_iters": 174,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 112,
+          "active_s": 1.6136,
+          "active_tflops": 1.797,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 113,
+          "active_s": 1.5232,
+          "active_tflops": 1.903,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 114,
+          "active_s": 1.5322,
+          "active_tflops": 1.892,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 115,
+          "active_s": 1.5275,
+          "active_tflops": 1.898,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 116,
+          "active_s": 1.5279,
+          "active_tflops": 1.897,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 117,
+          "active_s": 1.5227,
+          "active_tflops": 1.904,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 118,
+          "active_s": 1.6769,
+          "active_tflops": 1.729,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 119,
+          "active_s": 1.6738,
+          "active_tflops": 1.732,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 120,
+          "active_s": 1.5264,
+          "active_tflops": 1.899,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 121,
+          "active_s": 1.5275,
+          "active_tflops": 1.898,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 122,
+          "active_s": 1.5316,
+          "active_tflops": 1.893,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 123,
+          "active_s": 1.5247,
+          "active_tflops": 1.901,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 124,
+          "active_s": 1.5275,
+          "active_tflops": 1.898,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 125,
+          "active_s": 1.5675,
+          "active_tflops": 1.849,
+          "spin_iters": 164,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 126,
+          "active_s": 1.6689,
+          "active_tflops": 1.737,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 127,
+          "active_s": 1.5285,
+          "active_tflops": 1.897,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.25
+        },
+        {
+          "cycle": 128,
+          "active_s": 1.5323,
+          "active_tflops": 1.892,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 129,
+          "active_s": 1.5334,
+          "active_tflops": 1.891,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 130,
+          "active_s": 1.5264,
+          "active_tflops": 1.899,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 131,
+          "active_s": 1.5225,
+          "active_tflops": 1.904,
+          "spin_iters": 159,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 132,
+          "active_s": 1.8207,
+          "active_tflops": 1.592,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 133,
+          "active_s": 1.5231,
+          "active_tflops": 1.903,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 134,
+          "active_s": 1.534,
+          "active_tflops": 1.89,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 135,
+          "active_s": 1.5276,
+          "active_tflops": 1.898,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 136,
+          "active_s": 1.5295,
+          "active_tflops": 1.896,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 137,
+          "active_s": 1.5216,
+          "active_tflops": 1.905,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 138,
+          "active_s": 1.6775,
+          "active_tflops": 1.728,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 139,
+          "active_s": 1.6743,
+          "active_tflops": 1.732,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 140,
+          "active_s": 1.5243,
+          "active_tflops": 1.902,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 141,
+          "active_s": 1.5299,
+          "active_tflops": 1.895,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 142,
+          "active_s": 1.5326,
+          "active_tflops": 1.892,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 143,
+          "active_s": 1.5257,
+          "active_tflops": 1.9,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 144,
+          "active_s": 1.5253,
+          "active_tflops": 1.901,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 145,
+          "active_s": 1.5217,
+          "active_tflops": 1.905,
+          "spin_iters": 157,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.55
+        },
+        {
+          "cycle": 146,
+          "active_s": 1.8221,
+          "active_tflops": 1.591,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 147,
+          "active_s": 1.6517,
+          "active_tflops": 1.755,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 148,
+          "active_s": 1.5324,
+          "active_tflops": 1.892,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 149,
+          "active_s": 1.5271,
+          "active_tflops": 1.898,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 150,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 174,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 151,
+          "active_s": 1.5219,
+          "active_tflops": 1.905,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 152,
+          "active_s": 1.6799,
+          "active_tflops": 1.726,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 153,
+          "active_s": 1.6753,
+          "active_tflops": 1.731,
+          "spin_iters": 175,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 154,
+          "active_s": 1.5256,
+          "active_tflops": 1.9,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 155,
+          "active_s": 1.5277,
+          "active_tflops": 1.898,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 156,
+          "active_s": 1.5328,
+          "active_tflops": 1.891,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 157,
+          "active_s": 1.5241,
+          "active_tflops": 1.902,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 158,
+          "active_s": 1.5257,
+          "active_tflops": 1.9,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 159,
+          "active_s": 1.6755,
+          "active_tflops": 1.73,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 160,
+          "active_s": 1.6775,
+          "active_tflops": 1.728,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 161,
+          "active_s": 1.5209,
+          "active_tflops": 1.906,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 162,
+          "active_s": 1.5338,
+          "active_tflops": 1.89,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 163,
+          "active_s": 1.5281,
+          "active_tflops": 1.897,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 164,
+          "active_s": 1.5315,
+          "active_tflops": 1.893,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 165,
+          "active_s": 1.5224,
+          "active_tflops": 1.904,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 35.85
+        },
+        {
+          "cycle": 166,
+          "active_s": 1.6608,
+          "active_tflops": 1.746,
+          "spin_iters": 158,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 167,
+          "active_s": 1.5307,
+          "active_tflops": 1.894,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 168,
+          "active_s": 1.6773,
+          "active_tflops": 1.728,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 169,
+          "active_s": 1.5194,
+          "active_tflops": 1.908,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 170,
+          "active_s": 1.5316,
+          "active_tflops": 1.893,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 171,
+          "active_s": 1.528,
+          "active_tflops": 1.897,
+          "spin_iters": 171,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 172,
+          "active_s": 1.5316,
+          "active_tflops": 1.893,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 173,
+          "active_s": 1.5223,
+          "active_tflops": 1.904,
+          "spin_iters": 173,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 174,
+          "active_s": 1.5267,
+          "active_tflops": 1.899,
+          "spin_iters": 157,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 175,
+          "active_s": 1.5255,
+          "active_tflops": 1.9,
+          "spin_iters": 159,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 176,
+          "active_s": 1.6661,
+          "active_tflops": 1.74,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 177,
+          "active_s": 1.6374,
+          "active_tflops": 1.771,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 178,
+          "active_s": 1.5323,
+          "active_tflops": 1.892,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 179,
+          "active_s": 1.5272,
+          "active_tflops": 1.898,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 180,
+          "active_s": 1.5268,
+          "active_tflops": 1.899,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 181,
+          "active_s": 1.5232,
+          "active_tflops": 1.903,
+          "spin_iters": 159,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 182,
+          "active_s": 1.8185,
+          "active_tflops": 1.594,
+          "spin_iters": 175,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 183,
+          "active_s": 1.6429,
+          "active_tflops": 1.765,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.15
+        },
+        {
+          "cycle": 184,
+          "active_s": 1.5328,
+          "active_tflops": 1.891,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 185,
+          "active_s": 1.5288,
+          "active_tflops": 1.896,
+          "spin_iters": 170,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 186,
+          "active_s": 1.53,
+          "active_tflops": 1.895,
+          "spin_iters": 173,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 187,
+          "active_s": 1.521,
+          "active_tflops": 1.906,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 188,
+          "active_s": 1.5258,
+          "active_tflops": 1.9,
+          "spin_iters": 157,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 189,
+          "active_s": 1.678,
+          "active_tflops": 1.728,
+          "spin_iters": 174,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 190,
+          "active_s": 1.5274,
+          "active_tflops": 1.898,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 191,
+          "active_s": 1.5276,
+          "active_tflops": 1.898,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 192,
+          "active_s": 1.5337,
+          "active_tflops": 1.89,
+          "spin_iters": 171,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 193,
+          "active_s": 1.5235,
+          "active_tflops": 1.903,
+          "spin_iters": 172,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 194,
+          "active_s": 1.5284,
+          "active_tflops": 1.897,
+          "spin_iters": 172,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 195,
+          "active_s": 1.6733,
+          "active_tflops": 1.733,
+          "spin_iters": 174,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 196,
+          "active_s": 1.7699,
+          "active_tflops": 1.638,
+          "spin_iters": 140,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 197,
+          "active_s": 1.6792,
+          "active_tflops": 1.726,
+          "spin_iters": 146,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        },
+        {
+          "cycle": 198,
+          "active_s": 1.7041,
+          "active_tflops": 1.701,
+          "spin_iters": 128,
+          "thermal_state": null,
+          "chassis_temp_c": null
+        },
+        {
+          "cycle": 199,
+          "active_s": 1.7598,
+          "active_tflops": 1.647,
+          "spin_iters": 145,
+          "thermal_state": "Nominal",
+          "chassis_temp_c": 36.35
+        }
+      ]
+    },
+    "comparison": {
+      "keep_warm_steady_slowdown_pct": -1.71,
+      "keep_warm_last8_slowdown_pct": 1.34,
+      "thermal_slack_speedup_over_keep_warm_x": 0.983
+    }
+  }
+}

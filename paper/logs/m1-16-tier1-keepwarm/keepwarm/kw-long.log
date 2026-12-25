@@ -1,0 +1,57 @@
+=== Regime 2: Sustained Multi-Second Wave-Stage Regime on Fanless M4 MacBook Air ===
+  Cooling 40s before thermal_slack_rest...
+    [thermal_slack_rest] cycle  1/200: active=1.534s (1.89 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle  8/200: active=1.546s (1.88 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle 16/200: active=1.540s (1.88 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle 24/200: active=1.673s (1.73 TFLOP/s) temp=31.45C state=Nominal
+    [thermal_slack_rest] cycle 32/200: active=1.537s (1.89 TFLOP/s) temp=31.45C state=Nominal
+    [thermal_slack_rest] cycle 40/200: active=1.539s (1.88 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle 48/200: active=1.536s (1.89 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle 56/200: active=1.536s (1.89 TFLOP/s) temp=31.55C state=Nominal
+    [thermal_slack_rest] cycle 64/200: active=1.539s (1.88 TFLOP/s) temp=31.85C state=Nominal
+    [thermal_slack_rest] cycle 72/200: active=1.535s (1.89 TFLOP/s) temp=31.85C state=Nominal
+    [thermal_slack_rest] cycle 80/200: active=1.540s (1.88 TFLOP/s) temp=31.95C state=Nominal
+    [thermal_slack_rest] cycle 88/200: active=1.539s (1.88 TFLOP/s) temp=31.95C state=Nominal
+    [thermal_slack_rest] cycle 96/200: active=1.537s (1.89 TFLOP/s) temp=32.15C state=Nominal
+    [thermal_slack_rest] cycle 104/200: active=1.539s (1.88 TFLOP/s) temp=32.15C state=Nominal
+    [thermal_slack_rest] cycle 112/200: active=1.553s (1.87 TFLOP/s) temp=32.15C state=Nominal
+    [thermal_slack_rest] cycle 120/200: active=1.558s (1.86 TFLOP/s) temp=32.25C state=Nominal
+    [thermal_slack_rest] cycle 128/200: active=1.695s (1.71 TFLOP/s) temp=32.25C state=Nominal
+    [thermal_slack_rest] cycle 136/200: active=1.556s (1.86 TFLOP/s) temp=32.45C state=Nominal
+    [thermal_slack_rest] cycle 144/200: active=1.556s (1.86 TFLOP/s) temp=32.45C state=Nominal
+    [thermal_slack_rest] cycle 152/200: active=1.564s (1.85 TFLOP/s) temp=32.65C state=Nominal
+    [thermal_slack_rest] cycle 160/200: active=1.560s (1.86 TFLOP/s) temp=32.65C state=Nominal
+    [thermal_slack_rest] cycle 168/200: active=1.564s (1.85 TFLOP/s) temp=32.65C state=Nominal
+    [thermal_slack_rest] cycle 176/200: active=1.557s (1.86 TFLOP/s) temp=32.85C state=Nominal
+    [thermal_slack_rest] cycle 184/200: active=1.563s (1.86 TFLOP/s) temp=32.85C state=Nominal
+    [thermal_slack_rest] cycle 192/200: active=1.562s (1.86 TFLOP/s) temp=32.95C state=Nominal
+    [thermal_slack_rest] cycle 200/200: active=1.559s (1.86 TFLOP/s) temp=32.95C state=Nominal
+  Cooling 80s before minimesh_gpu_keep_warm...
+    [minimesh_gpu_keep_warm] cycle  1/200: active=1.546s (1.87 TFLOP/s) temp=33.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle  8/200: active=1.557s (1.86 TFLOP/s) temp=33.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 16/200: active=1.544s (1.88 TFLOP/s) temp=33.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 24/200: active=1.787s (1.62 TFLOP/s) temp=33.05C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 32/200: active=1.525s (1.90 TFLOP/s) temp=33.05C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 40/200: active=1.525s (1.90 TFLOP/s) temp=33.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 48/200: active=1.525s (1.90 TFLOP/s) temp=33.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 56/200: active=1.525s (1.90 TFLOP/s) temp=34.05C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 64/200: active=1.525s (1.90 TFLOP/s) temp=34.05C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 72/200: active=1.525s (1.90 TFLOP/s) temp=34.05C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 80/200: active=1.525s (1.90 TFLOP/s) temp=34.45C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 88/200: active=1.525s (1.90 TFLOP/s) temp=34.45C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 96/200: active=1.521s (1.91 TFLOP/s) temp=34.85C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 104/200: active=1.830s (1.58 TFLOP/s) temp=34.85C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 112/200: active=1.649s (1.76 TFLOP/s) temp=35.25C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 120/200: active=1.674s (1.73 TFLOP/s) temp=35.25C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 128/200: active=1.528s (1.90 TFLOP/s) temp=35.25C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 136/200: active=1.528s (1.90 TFLOP/s) temp=35.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 144/200: active=1.526s (1.90 TFLOP/s) temp=35.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 152/200: active=1.522s (1.90 TFLOP/s) temp=35.85C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 160/200: active=1.676s (1.73 TFLOP/s) temp=35.85C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 168/200: active=1.531s (1.89 TFLOP/s) temp=36.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 176/200: active=1.525s (1.90 TFLOP/s) temp=36.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 184/200: active=1.643s (1.76 TFLOP/s) temp=36.15C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 192/200: active=1.528s (1.90 TFLOP/s) temp=36.35C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 200/200: active=1.760s (1.65 TFLOP/s) temp=36.35C state=Nominal
+  ==> Steady-state active burst: thermal_slack=1.606s vs keep_warm=1.579s (keep-warm slowdown: -1.71%, last-8: +1.34%)
+saved kw-long.json (1411 s)

@@ -1,0 +1,18 @@
+=== Regime 1: Sub-ms Single-Token Micro-Burst Governor Test (Cool Chassis) ===
+  [idle_sleep_between_microbursts] mean=7.877ms, p50=7.887ms, p95=8.340ms
+  [gpu_keep_warm_between_microbursts] mean=5.011ms, p50=4.923ms, p95=5.592ms
+=== Regime 2: Sustained Multi-Second Wave-Stage Regime on Fanless M4 MacBook Air ===
+  Cooling 40s before thermal_slack_rest...
+    [thermal_slack_rest] cycle  1/34: active=1.544s (1.88 TFLOP/s) temp=29.95C state=Nominal
+    [thermal_slack_rest] cycle  8/34: active=1.559s (1.86 TFLOP/s) temp=29.95C state=Nominal
+    [thermal_slack_rest] cycle 16/34: active=1.550s (1.87 TFLOP/s) temp=29.95C state=Nominal
+    [thermal_slack_rest] cycle 24/34: active=1.553s (1.87 TFLOP/s) temp=29.95C state=Nominal
+    [thermal_slack_rest] cycle 32/34: active=1.701s (1.70 TFLOP/s) temp=30.25C state=Nominal
+  Cooling 80s before minimesh_gpu_keep_warm...
+    [minimesh_gpu_keep_warm] cycle  1/34: active=1.549s (1.87 TFLOP/s) temp=30.45C state=Nominal
+    [minimesh_gpu_keep_warm] cycle  8/34: active=1.547s (1.87 TFLOP/s) temp=30.45C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 16/34: active=1.548s (1.87 TFLOP/s) temp=30.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 24/34: active=1.549s (1.87 TFLOP/s) temp=30.55C state=Nominal
+    [minimesh_gpu_keep_warm] cycle 32/34: active=1.550s (1.87 TFLOP/s) temp=31.05C state=Nominal
+  ==> Steady-state active burst: thermal_slack=1.621s vs keep_warm=1.630s (keep-warm slowdown: +0.55%, last-8: +0.36%)
+Saved DVFS control-law verification to ~/deepinfer-m1/results/kwbench/kw-r1.json (354.61s)

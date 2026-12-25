@@ -1,0 +1,6 @@
+[12-25 17:28:30] start r1 cfabcb3 | swap used 643.19M | load { 2.36 2.71 3.01 } | AC Power | lid closed No | mediaanalysisd cpu% 131.1
+[12-25 17:34:25] done r1 exit 0 | swap used 643.19M | load { 3.46 3.18 3.11 } | AC Power | lid closed No | mediaanalysisd cpu% 173.3
+[12-25 17:38:25] start r2 cfabcb3 | swap used 643.19M | load { 3.24 3.15 3.10 } | AC Power | lid closed No | mediaanalysisd cpu%  91.8
+[12-25 17:44:16] done r2 exit 0 | swap used 643.19M | load { 2.55 2.55 2.80 } | AC Power | lid closed No | mediaanalysisd cpu% 180.5
+[12-25 18:17:58] start r3 cfabcb3 | swap used 579.19M | load { 1.74 1.87 2.14 } | AC Power | lid closed No | mediaanalysisd cpu%   0.0
+[12-25 18:23:54] done r3 exit 0 | swap used 579.19M | load { 1.94 1.91 2.05 } | AC Power | lid closed No | mediaanalysisd cpu%   0.0
