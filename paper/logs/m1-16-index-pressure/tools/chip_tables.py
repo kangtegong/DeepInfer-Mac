@@ -1,4 +1,9 @@
-"""Tables of `chip-matrix/` (chip_matrix.py, two runs; unroll_probe.py): python chip_tables.py DIR > tables.md"""
+"""Tables of `chip-matrix/` (chip_matrix.py, two runs; unroll_probe.py): python chip_tables.py DIR > tables.md
+
+DIR holds `run1.jsonl` / `run2.jsonl` (every opt-in), `fix1.jsonl` / `fix2.jsonl` (the two kernels with
+DEEPINFER_SIMD_UNROLL=1), `victim.jsonl` and `probe-*.jsonl`, or any subset of them.
+"""
+import io
 import json
 import sys
 from pathlib import Path
@@ -61,6 +66,9 @@ def med(run, **want):
     return got[0]["median_ms"] if got else None
 
 
+out = sys.stdout
+if not headers:  # no run1 / run2 in this folder: the opt-in tables are left out
+    sys.stdout = io.StringIO()
 print("# Every opt-in of the index path on the base M1 (`chip-matrix/`)\n")
 for h in headers:
     print(f"- run {'2 (arms mirrored)' if h['mirror'] else '1'}: {h['device']}, {h['memory_gib']:.0f} GiB, MLX {h['mlx']}, "
@@ -153,11 +161,12 @@ for cap, label in CAPS:
         used = sorted({k for x in g if x for k in x["used"]})
         print(f"| {label} | {[x for x in g if x][0]['queries']} | {pair(off)} | {pair(on)} | {change(off, on)} | {'yes' if ok else 'NO'} | {', '.join(used)} |")
 
+sys.stdout = out
 fix = [rows("fix1.jsonl"), rows("fix2.jsonl")]
 if any(fix):
-    print("\n# The two kernels with `DEEPINFER_SIMD_UNROLL=1` (`fix1.jsonl`, `fix2.jsonl`: the indexer of this change in an overlay)\n")
+    print(("\n" if headers else "") + "# The two kernels with `DEEPINFER_SIMD_UNROLL=1` (`fix1.jsonl`, `fix2.jsonl`: the patched indexer of this change)\n")
     for h in [f[0] for f in fix if f]:
-        print(f"- run {'2 (arms mirrored)' if h['mirror'] else '1'}: {h['device']}, MLX {h['mlx']}, indexer SHA-1 `{h['indexer_sha1']}`, "
+        print(f"- run {'2 (arms mirrored)' if h['mirror'] else '1'}: {h['device']}, {h['memory_gib']:.0f} GiB, MLX {h['mlx']}, indexer SHA-1 `{h['indexer_sha1']}`, "
               f"{h['reps']} trials per arm ({h['gather_reps']} in the gathered call), swap in use at start {h['swap_used_mb']:.0f} MB")
     L20 = ("tiled", "block", "block_wide", "block_first", "block_first_unrolled", "block_first_unrolled_wide")
     print("\n## The candidate-source call (token Top-512 and 2,048 candidate blocks), 256 queries, ms\n")

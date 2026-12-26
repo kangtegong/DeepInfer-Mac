@@ -1,0 +1,7 @@
+[12-27 00:00:13] start 5f23952 | indexer 6611c8c6461e | Apple M4 Mac16,1 macOS 15.7.9 | AC Power | swap used 4160.31M | load { 2.75 2.97 2.88 }
+[12-27 00:00:55] fix1 exit 0 | AC Power | swap used 4152.31M | load { 2.48 2.89 2.86 }
+[12-27 00:01:37] fix2 exit 0 | AC Power | swap used 4144.31M | load { 2.96 2.96 2.88 }
+[12-27 00:01:37] probe on cfabcb3 | indexer f9870c2044d0 | AC Power | swap used 4144.31M | load { 2.96 2.96 2.88 }
+[12-27 00:02:00] probe 262k exit 0 | AC Power | swap used 4144.31M | load { 2.75 2.91 2.87 }
+[12-27 00:02:28] probe 524k exit 0 | AC Power | swap used 4144.31M | load { 2.50 2.84 2.84 }
+[12-27 00:02:28] end | AC Power | swap used 4144.31M | load { 2.50 2.84 2.84 }

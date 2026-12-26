@@ -139,10 +139,10 @@ Arms that do not build on this Mac:
 | 524K | 256 | 42.2 / 42.0 | 607 / 665 | +1341% / +1482% | yes | dense_block_scores, gather_four_blocks_kernel, radix_default, score_blocks_kernel |
 | 393K, 16 queries | 16 | 3.11 / 3.07 | 46.4 / 38.0 | +1393% / +1137% | yes | dense_block_scores, gather_four_blocks_kernel, radix_default, score_blocks_kernel |
 
-# The two kernels with `DEEPINFER_SIMD_UNROLL=1` (`fix1.jsonl`, `fix2.jsonl`: the indexer of this change in an overlay)
+# The two kernels with `DEEPINFER_SIMD_UNROLL=1` (`fix1.jsonl`, `fix2.jsonl`: the patched indexer of this change)
 
-- run 1: Apple M1, MLX 0.33.0, indexer SHA-1 `6611c8c6461e`, 6 trials per arm (12 in the gathered call), swap in use at start 272 MB
-- run 2 (arms mirrored): Apple M1, MLX 0.33.0, indexer SHA-1 `6611c8c6461e`, 6 trials per arm (12 in the gathered call), swap in use at start 272 MB
+- run 1: Apple M1, 16 GiB, MLX 0.33.0, indexer SHA-1 `6611c8c6461e`, 6 trials per arm (12 in the gathered call), swap in use at start 272 MB
+- run 2 (arms mirrored): Apple M1, 16 GiB, MLX 0.33.0, indexer SHA-1 `6611c8c6461e`, 6 trials per arm (12 in the gathered call), swap in use at start 272 MB
 
 ## The candidate-source call (token Top-512 and 2,048 candidate blocks), 256 queries, ms
 
