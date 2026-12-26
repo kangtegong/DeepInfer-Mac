@@ -1,0 +1,1 @@
+{"machine": "arm64", "mlx": "0.33.0", "pair_bits_equal_when_repeated_alone_one_slot": [true, true, true], "batched_equals_per_pair_kernel": false, "batched_vs_per_pair_max_abs_diff_over_max_abs": 0.00465}

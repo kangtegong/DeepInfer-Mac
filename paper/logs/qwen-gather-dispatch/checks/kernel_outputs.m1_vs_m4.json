@@ -1,0 +1,15 @@
+{
+ "what": "no_model_checks.py <out.npz> on the M1 and on the M4: outputs of the two kernels for one fixed input (256 pairs over 16 slots of a 200-slot array, 64 x 128 projections)",
+ "batched": {
+  "bit_equal_m1_vs_m4": true,
+  "values": 16384,
+  "sha256_m1": "f423594c1471d1b9",
+  "sha256_m4": "f423594c1471d1b9"
+ },
+ "per_pair": {
+  "bit_equal_m1_vs_m4": true,
+  "values": 16384,
+  "sha256_m1": "61c823a90df58f17",
+  "sha256_m4": "61c823a90df58f17"
+ }
+}

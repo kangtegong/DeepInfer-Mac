@@ -1,0 +1,56 @@
+{
+ "what": "scripts/gather_dispatch_count.py scripts/qwen_slab_engine.py single <slab> --rows 256 --prompts 16 --steps 10 --cache-gb <key>, DEEPINFER_QWEN_GATHER_WINDOW=1, M1",
+ "by_cache_gb": {
+  "0.15": {
+   "launches": 5274,
+   "pairs": 2359354,
+   "batched_launches": 5274,
+   "batched_pairs": 2359354,
+   "span_launches": 0,
+   "span_pairs": 0,
+   "distinct_launches": 0,
+   "distinct_pairs": 0,
+   "unread_launches": 0,
+   "other_calls": 0,
+   "mlx": "0.33.0",
+   "not_batched_pairs_p10_50_90": null,
+   "not_batched_slots_p10_50_90": null,
+   "not_batched_span_p10_50_90": null,
+   "not_batched_distinct_p10_50_90": null
+  },
+  "0.6": {
+   "launches": 4966,
+   "pairs": 2359410,
+   "batched_launches": 4966,
+   "batched_pairs": 2359410,
+   "span_launches": 0,
+   "span_pairs": 0,
+   "distinct_launches": 0,
+   "distinct_pairs": 0,
+   "unread_launches": 0,
+   "other_calls": 0,
+   "mlx": "0.33.0",
+   "not_batched_pairs_p10_50_90": null,
+   "not_batched_slots_p10_50_90": null,
+   "not_batched_span_p10_50_90": null,
+   "not_batched_distinct_p10_50_90": null
+  },
+  "4.0": {
+   "launches": 4966,
+   "pairs": 2359410,
+   "batched_launches": 4966,
+   "batched_pairs": 2359410,
+   "span_launches": 0,
+   "span_pairs": 0,
+   "distinct_launches": 0,
+   "distinct_pairs": 0,
+   "unread_launches": 0,
+   "other_calls": 0,
+   "mlx": "0.33.0",
+   "not_batched_pairs_p10_50_90": null,
+   "not_batched_slots_p10_50_90": null,
+   "not_batched_span_p10_50_90": null,
+   "not_batched_distinct_p10_50_90": null
+  }
+ }
+}

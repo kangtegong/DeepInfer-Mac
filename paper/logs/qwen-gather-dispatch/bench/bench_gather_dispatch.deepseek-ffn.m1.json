@@ -8,8 +8,8 @@
    "pairs": 512,
    "slots": 16,
    "batched_kernel": true,
-   "whole_slab_ms": 32.146,
-   "span_ms": 32.18,
+   "whole_slab_ms": 32.253,
+   "span_ms": 32.148,
    "bit_identical": true,
    "max_abs_diff_over_max_abs": 0.0
   },
@@ -17,19 +17,21 @@
    "pairs": 512,
    "slots": 128,
    "batched_kernel": true,
-   "whole_slab_ms": 33.382,
-   "span_ms": 32.127,
+   "whole_slab_ms": 33.277,
+   "span_ms": 32.198,
    "bit_identical": true,
-   "max_abs_diff_over_max_abs": 0.0
+   "max_abs_diff_over_max_abs": 0.0,
+   "gathered_ms": 42.759
   },
   {
    "pairs": 512,
    "slots": 129,
    "batched_kernel": false,
-   "whole_slab_ms": 104.559,
-   "span_ms": 32.149,
+   "whole_slab_ms": 104.531,
+   "span_ms": 32.012,
    "bit_identical": false,
-   "max_abs_diff_over_max_abs": 0.01462
+   "max_abs_diff_over_max_abs": 0.01462,
+   "gathered_ms": 43.081
   }
  ]
 }

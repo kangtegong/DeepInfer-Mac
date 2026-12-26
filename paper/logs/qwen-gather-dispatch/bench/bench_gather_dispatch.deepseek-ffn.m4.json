@@ -8,8 +8,8 @@
    "pairs": 512,
    "slots": 16,
    "batched_kernel": true,
-   "whole_slab_ms": 12.823,
-   "span_ms": 12.769,
+   "whole_slab_ms": 12.817,
+   "span_ms": 12.79,
    "bit_identical": true,
    "max_abs_diff_over_max_abs": 0.0
   },
@@ -17,28 +17,60 @@
    "pairs": 512,
    "slots": 128,
    "batched_kernel": true,
-   "whole_slab_ms": 13.168,
-   "span_ms": 12.777,
+   "whole_slab_ms": 13.133,
+   "span_ms": 12.763,
    "bit_identical": true,
-   "max_abs_diff_over_max_abs": 0.0
+   "max_abs_diff_over_max_abs": 0.0,
+   "gathered_ms": 18.418
   },
   {
    "pairs": 512,
    "slots": 129,
    "batched_kernel": false,
-   "whole_slab_ms": 67.595,
-   "span_ms": 12.79,
+   "whole_slab_ms": 68.5,
+   "span_ms": 12.778,
    "bit_identical": false,
-   "max_abs_diff_over_max_abs": 0.01462
+   "max_abs_diff_over_max_abs": 0.01462,
+   "gathered_ms": 18.527
   },
   {
    "pairs": 512,
-   "slots": 215,
+   "slots": 257,
    "batched_kernel": false,
-   "whole_slab_ms": 67.732,
-   "span_ms": 12.776,
+   "whole_slab_ms": 67.833,
+   "span_ms": 12.761,
    "bit_identical": false,
-   "max_abs_diff_over_max_abs": 0.0119
+   "max_abs_diff_over_max_abs": 0.01308,
+   "gathered_ms": 18.728
+  },
+  {
+   "pairs": 1024,
+   "slots": 16,
+   "batched_kernel": true,
+   "whole_slab_ms": 25.158,
+   "span_ms": 25.192,
+   "bit_identical": true,
+   "max_abs_diff_over_max_abs": 0.0
+  },
+  {
+   "pairs": 1024,
+   "slots": 256,
+   "batched_kernel": true,
+   "whole_slab_ms": 26.825,
+   "span_ms": 25.242,
+   "bit_identical": true,
+   "max_abs_diff_over_max_abs": 0.0,
+   "gathered_ms": 31.065
+  },
+  {
+   "pairs": 1024,
+   "slots": 257,
+   "batched_kernel": false,
+   "whole_slab_ms": 135.268,
+   "span_ms": 25.163,
+   "bit_identical": false,
+   "max_abs_diff_over_max_abs": 0.01389,
+   "gathered_ms": 30.976
   }
  ]
 }
