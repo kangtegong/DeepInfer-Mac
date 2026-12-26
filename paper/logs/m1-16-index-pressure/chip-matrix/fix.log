@@ -1,0 +1,6 @@
+[12-26 23:25:56] start cfabcb3 | overlay indexer 6611c8c6461e | AC Power | swap used 271.94M | load { 2.76 2.64 2.70 }
+[12-26 23:30:34] fix1 exit 0 | AC Power | swap used 271.94M | load { 2.70 3.06 2.90 }
+[12-26 23:34:46] fix2 exit 0 | AC Power | swap used 271.94M | load { 2.11 2.54 2.71 }
+[12-26 23:36:04] probe 262k exit 0 | AC Power | swap used 271.94M | load { 2.40 2.59 2.71 }
+[12-26 23:38:09] probe 524k exit 0 | AC Power | swap used 271.94M | load { 2.21 2.56 2.69 }
+[12-26 23:38:09] end | AC Power | swap used 271.94M | load { 2.21 2.56 2.69 }

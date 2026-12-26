@@ -1,0 +1,5 @@
+[12-26 23:04:39] start cfabcb3 | indexer f9870c2044d0 | ops 0cbcb7f42216 | AC Power | swap used 271.94M | load { 2.55 2.68 2.63 }
+[12-26 23:11:11] run1 exit 0 | AC Power | swap used 271.94M | load { 2.99 3.09 2.91 }
+[12-26 23:17:36] run2 exit 0 | AC Power | swap used 271.94M | load { 2.14 2.62 2.75 }
+[12-26 23:18:08] victim exit 0 | AC Power | swap used 271.94M | load { 2.78 2.71 2.78 }
+[12-26 23:18:08] end | AC Power | swap used 271.94M | load { 2.78 2.71 2.78 }
