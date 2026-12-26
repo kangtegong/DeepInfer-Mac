@@ -174,6 +174,94 @@ MLX peak above the start of the call, GiB (largest over both runs):
 | 524K | 256 | 42.8 / 42.5 | 37.7 / 37.5 | 630 / 578 | 34.2 / 33.9 | 18.4× / 17.1× | -20% / -20% | yes |
 | 393K, 16 queries | 16 | 3.04 / 3.02 | 2.71 / 2.66 | 40.7 / 36.4 | 2.52 / 2.47 | 16.2× / 14.8× | -17% / -18% | yes |
 
+# PR #20's `recompute` with `DEEPINFER_BLOCK_WIDE_REDUCE=1` in its two kernels (`recompute1.jsonl`, `recompute2.jsonl`)
+
+- run 1: Apple M1, 16 GiB, MLX 0.33.0, indexer SHA-1 `c7b4d9a4289f`, 6 trials per arm, swap in use at start 264 MB
+- run 2 (arms mirrored): Apple M1, 16 GiB, MLX 0.33.0, indexer SHA-1 `c7b4d9a4289f`, 6 trials per arm, swap in use at start 264 MB
+
+## Dense Top-512 (`experiments/dosa_captured_ab.py`'s `measure()`), ms
+
+| capture | `tiled` | `block` | `block` + option | `recompute` | `recompute` + option | option in `recompute` | `recompute` against `tiled`: as is → option | Top-512 equal to `tiled` and to capture | paths |
+|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| 32K | 27.5 / 27.4 | 37.4 / 37.4 | 31.0 / 31.0 | 27.5 / 27.5 | 27.5 / 27.4 | +0% / -0% | -0% / +0% → -0% / -0% | yes | ['tiled'] |
+| 262K | 235 / 234 | 301 / 302 | 252 / 252 | 328 / 329 | 273 / 273 | -17% / -17% | +40% / +40% → +16% / +17% | yes | ['block_prescreen_recompute'] |
+| 393K | 351 / 352 | 451 / 452 | 375 / 375 | 468 / 468 | 389 / 389 | -17% / -17% | +33% / +33% → +11% / +11% | yes | ['block_prescreen_recompute'] |
+| 524K | 464 / 468 | 599 / 598 | 499 / 498 | 607 / 608 | 505 / 506 | -17% / -17% | +31% / +30% → +9% / +8% | yes | ['block_prescreen_recompute'] |
+| 393K, 16 queries | 23.3 / 23.2 | 42.4 / 42.3 | 37.4 / 37.7 | 44.7 / 44.5 | 38.5 / 38.5 | -14% / -14% | +92% / +92% → +65% / +66% | yes | ['block_prescreen_recompute'] |
+
+MLX peak above the start of the call, GiB (largest over both runs):
+
+| capture | `tiled` | `block` | `recompute` | `recompute` + option |
+|---|---:|---:|---:|---:|
+| 32K | 0.27 | 0.01 | 0.27 | 0.27 |
+| 262K | 2.16 | 0.10 | 0.05 | 0.05 |
+| 393K | 3.14 | 0.14 | 0.06 | 0.06 |
+| 524K | 4.15 | 0.19 | 0.08 | 0.08 |
+| 393K, 16 queries | 0.25 | 0.06 | 0.05 | 0.05 |
+
+## The steps of `recompute` (`recompute_stages.py`), 262K capture: 256 queries, 131,200 keys, 4,100 blocks of 32, 12 trials, indexer SHA-1 `c7b4d9a4289f`
+
+| row | median, ms | range, ms | bits equal to |
+|---|---:|---:|---|
+| `maxima` | 279 | 279–279 |  |
+| `maxima_wide` | 232 | 232–232 | `maxima`: yes |
+| `maxima_no_rounding` | 216 | 216–216 |  |
+| `maxima_no_reduction` | 184 | 184–184 |  |
+| `select_blocks` | 0.82 | 0.78–0.91 |  |
+| `refine` | 42.4 | 42.3–42.5 |  |
+| `refine_wide` | 34.7 | 34.6–34.8 | `refine`: yes |
+| `select_keys` | 1.62 | 1.55–1.69 |  |
+| `block` | 289 | 288–290 |  |
+| `block_wide` | 238 | 238–238 | `block`: yes |
+| `tiles` | 221 | 217–228 |  |
+| `recompute` | 322 | 322–323 | `tiled_top512`: yes |
+| `recompute_wide` | 267 | 267–268 | `recompute`: yes |
+| `tiled_top512` | 223 | 222–224 |  |
+
+The four steps add up to 324 ms (`recompute`: 322). Of the first pass, the head reduction is 34% and its two roundings per head 23%.
+
+## The steps of `recompute` (`recompute_stages.py`), 393K capture: 256 queries, 196,736 keys, 6,148 blocks of 32, 12 trials, indexer SHA-1 `c7b4d9a4289f`
+
+| row | median, ms | range, ms | bits equal to |
+|---|---:|---:|---|
+| `maxima` | 419 | 419–419 |  |
+| `maxima_wide` | 348 | 348–348 | `maxima`: yes |
+| `maxima_no_rounding` | 324 | 324–324 |  |
+| `maxima_no_reduction` | 275 | 275–276 |  |
+| `select_blocks` | 1.02 | 0.83–1.73 |  |
+| `refine` | 42.6 | 42.3–43.5 |  |
+| `refine_wide` | 34.8 | 34.7–35.8 | `refine`: yes |
+| `select_keys` | 1.75 | 1.56–3.45 |  |
+| `block` | 434 | 431–457 |  |
+| `block_wide` | 356 | 356–356 | `block`: yes |
+| `tiles` | 334 | 325–386 |  |
+| `recompute` | 462 | 462–463 | `tiled_top512`: yes |
+| `recompute_wide` | 383 | 383–384 | `recompute`: yes |
+| `tiled_top512` | 333 | 332–334 |  |
+
+The four steps add up to 464 ms (`recompute`: 462). Of the first pass, the head reduction is 34% and its two roundings per head 23%.
+
+## The steps of `recompute` (`recompute_stages.py`), 524K capture: 256 queries, 262,272 keys, 8,196 blocks of 32, 12 trials, indexer SHA-1 `c7b4d9a4289f`
+
+| row | median, ms | range, ms | bits equal to |
+|---|---:|---:|---|
+| `maxima` | 558 | 558–559 |  |
+| `maxima_wide` | 464 | 464–464 | `maxima`: yes |
+| `maxima_no_rounding` | 432 | 432–432 |  |
+| `maxima_no_reduction` | 367 | 367–379 |  |
+| `select_blocks` | 1.51 | 0.91–29.6 |  |
+| `refine` | 42.8 | 42.4–43.1 |  |
+| `refine_wide` | 35.1 | 34.8–35.5 | `refine`: yes |
+| `select_keys` | 2.13 | 2.03–3.50 |  |
+| `block` | 582 | 575–607 |  |
+| `block_wide` | 475 | 474–475 | `block`: yes |
+| `tiles` | 453 | 431–502 |  |
+| `recompute` | 602 | 602–604 | `tiled_top512`: yes |
+| `recompute_wide` | 500 | 500–500 | `recompute`: yes |
+| `tiled_top512` | 443 | 441–451 |  |
+
+The four steps add up to 605 ms (`recompute`: 602). Of the first pass, the head reduction is 34% and its two roundings per head 23%.
+
 ## `experiments/qwen_victim_sort_replay.py --slots 202 1618 3236` (Issue #12 #14, on by default), CPU
 
 | slots | timed calls | naive, ms | cached, ms | speedup, round 1 / round 2 | exact |

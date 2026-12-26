@@ -18,6 +18,8 @@ With `--overlay DIR`, a directory holding a `deepinfer_mac` package that has DEE
 DEEPINFER_BLOCK_WIDE_REDUCE and is imported instead of REPO's, the `l20` suite adds `block` with the wide reduction and
 block-first with the unrolled loops (alone and with the wide reduction), and `gather3` times the same call as `gather`
 with four arms: the general scorer, the general scorer with the wide reduction, PR #27's kernel and PR #27's kernel unrolled.
+The `dense` suite then has a group `recompute`: `tiled`, `block` and DEEPINFER_BLOCK_PRESCREEN=recompute, the last two
+without and with DEEPINFER_BLOCK_WIDE_REDUCE=1.
 
 The engine enables six of these kernels for one chip only, by `mx.device_info()["device_name"]`. For such an arm
 this script answers that check with the chip's name (`device` in its row) and for that arm only; the engine is not
@@ -137,7 +139,14 @@ count(ix, "_radix_topk_kernel", lambda args, kw: "radix_banded" if (args and arg
 count(ix, "_gather_four_blocks_kernel", lambda args, kw: "gather_four_blocks_unrolled" if (args and args[0]) or kw.get("unroll") else "gather_four_blocks_kernel")
 count(ix, "_score_blocks_kernel", lambda args, kw: "score_blocks_wide" if kw.get("wide") else "score_blocks_kernel")
 count(ix, "_l20_block_scores_kernel", lambda args, kw: "l20_block_scores_unrolled" if (args and args[0]) or kw.get("unroll") else "l20_block_scores_kernel")
+count(ix, "_score_max32_blocks_kernel", lambda args, kw: "score_max32_wide" if kw.get("wide") else "score_max32_kernel")
+count(ix, "_refine_prescreen_32_kernel", lambda args, kw: "refine_prescreen_wide" if kw.get("wide") else "refine_prescreen_kernel")
 HAS_OPTIONS = hasattr(ix, "_simd_unroll") and hasattr(ix, "_wide_reduce")
+if HAS_OPTIONS:  # PR #20's recompute beside `block`, each without and with the wide reduction
+    BLOCK, RECOMPUTE = dict(T, DEEPINFER_DENSE_MODE="block"), dict(T, DEEPINFER_BLOCK_PRESCREEN="recompute")
+    GROUPS["recompute"] = {"tiled": T, "block": BLOCK, "block_wide": dict(BLOCK, DEEPINFER_BLOCK_WIDE_REDUCE="1"),
+                           "prescreen_recompute": RECOMPUTE,
+                           "prescreen_recompute_wide": dict(RECOMPUTE, DEEPINFER_BLOCK_WIDE_REDUCE="1")}
 count(m5_tiles, "run", lambda args, kw: "m5_exact_tiles")
 
 
