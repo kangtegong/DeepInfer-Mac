@@ -1,0 +1,5 @@
+[12-27 00:36:06] start 02efd1a | indexer c7b4d9a4289f | Apple M4 Mac16,1 macOS 15.7.9 | AC Power | swap used 3935.94M | load { 1.35 1.39 1.59 }
+[12-27 00:36:46] recompute1 exit 0 | AC Power | swap used 3935.94M | load { 1.25 1.37 1.57 }
+[12-27 00:37:27] recompute2 exit 0 | AC Power | swap used 3935.94M | load { 1.09 1.32 1.54 }
+[12-27 00:37:59] stages 262144 exit 0 | AC Power | swap used 3935.94M | load { 0.96 1.26 1.51 }
+[12-27 00:37:59] end | AC Power | swap used 3935.94M | load { 0.96 1.26 1.51 }
