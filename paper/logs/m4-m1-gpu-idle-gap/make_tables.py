@@ -200,44 +200,111 @@ def single_tables():
     print()
 
 
-def hold_table():
-    """How long the top GPU state lasted after each gap, for the runs with one gap per 21 s."""
-    print("### After each gap: how long the top state lasted (M4 alone, one 200 ms gap per 21 s)\n")
-    print("Gap times are rebuilt from the step start times with the engine's rule (first step, then the first step")
-    print("that starts 21 s after the previous gap ended). `held` runs from the gap to the first 0.75 s spent")
-    print("with under 30 % of GPU on-time in the top state.\n")
-    print("| run | gap at s | clock before the gap | top state back after s | held s |")
-    print("|---|---|---|---|---|")
+def on_mhz(x, hz):
+    """On-time GPU clock of one trace sample and its on-time share."""
+    on = {n: r for n, r in x["GPUPH"]["res"].items() if n not in IDLE}
+    tot = sum(on.values())
+    if tot <= 0.02:
+        return None, tot
+    return sum(hz[min(len(hz) - 1, int(n[1:]))] / 1e6 * r for n, r in on.items()) / tot, tot
+
+
+def hold_runs():
+    """Steps, trace and gap times of the M4-alone runs with one gap per 21 s."""
     for r in [x for x in RUNS if x["kind"] == "single" and x["every_s"] == 21]:
-        steps = [(float(m[1]), float(m[3])) for m in
+        steps = [(float(m[1]), float(m[3]), float(m[4]), float(m[5])) for m in
                  (SINGLE.match(l) for l in (D / "single" / f"{r['id']}.log").read_text().splitlines()) if m]
         samples, hz = load_soc(D / "single" / f"{r['id']}.soc.jsonl.gz")
-        top = f"P{len(hz) - 1}"
-
-        def share(x):
-            on = 1.0 - x["GPUPH"]["res"].get("OFF", 0.0)
-            return x["GPUPH"]["res"].get(top, 0.0) / on if on > 0.02 else None
-
-        starts = [t - d for t, d in steps]
+        starts = [t - d for t, d, _, _ in steps]
         gaps, last = [], float("-inf")
         for k, t0 in enumerate(starts):
             if k and t0 - last >= r["every_s"]:
                 gaps.append(t0)
                 last = t0 + r["gap_ms"] / 1e3
+        yield r, steps, starts, samples, hz, gaps
+
+
+def hold_table():
+    """How long the top GPU states lasted after each gap, for the runs with one gap per 21 s."""
+    print("### After each gap: how long the top state lasted (M4 alone, one 200 ms gap per 21 s)\n")
+    print("Gap times are rebuilt from the step start times with the engine's rule (first step, then the first step")
+    print("that starts 21 s after the previous gap ended). `falls after` is the time from the gap to the first 2 s")
+    print("whose on-time GPU clock averages under 1100 MHz (the middle of those 2 s). The next two columns cover")
+    print("1.5 to 17 s after the gap: the on-time clock, and the seconds of samples under 1100 MHz.")
+    print("`first dip` is the measure an earlier version of this table called `held`: the first 0.75 s with under")
+    print("30 % of GPU on-time in the top state (1578 MHz).\n")
+    print("| run | gap at s | clock before the gap | top state back after s | falls after s | MHz, 1.5–17 s after | s under 1100 MHz, 1.5–17 s after | first dip after s |")
+    print("|---|---|---|---|---|---|---|---|")
+    first = []
+    for r, steps, starts, samples, hz, gaps in hold_runs():
+        top = f"P{len(hz) - 1}"
+        series = [(x["t"],) + on_mhz(x, hz) + (x["dt"],) for x in samples]
+
+        def roll(t):
+            sel = [(m, on * dt) for tt, m, on, dt in series if t - 2.0 < tt <= t and m is not None]
+            w = sum(k for _, k in sel)
+            return sum(m * k for m, k in sel) / w if w else None
+
+        def share(x):
+            on = 1.0 - x["GPUPH"]["res"].get("OFF", 0.0)
+            return x["GPUPH"]["res"].get(top, 0.0) / on if on > 0.02 else None
+
+        end_t = steps[-1][0]
+        busy0 = next(tt for tt, m, on, dt in series if on > 0.3)
+        fall0 = next(tt for tt, m, on, dt in series if tt > starts[0] and (roll(tt) or 9e9) < 1100)
+        first.append((r["id"], fall0 - 1.0 - busy0))
         for g in gaps:
             before = [share(x) for x in samples if g - 1.0 <= x["t"] <= g + 0.05 and share(x) is not None]
-            after = [(x["t"], share(x)) for x in samples if g + 0.5 < x["t"] <= steps[-1][0] and share(x) is not None]
+            after = [(x["t"], share(x)) for x in samples if g + 0.5 < x["t"] <= end_t and share(x) is not None]
             back = next((t for t, v in after if v >= 0.7), None)
-            end, run = None, 0
+            dip, run = None, 0
             for t, v in after:
                 run = run + 1 if v < 0.3 else 0
                 if run >= 3:
-                    end = t - 0.75
+                    dip = t - 0.75
                     break
-            print("| `%s` | %.1f | %s | %s | %s |" % (
+            fall = next((tt for tt, m, on, dt in series if g + 1.5 < tt <= end_t and (roll(tt) or 9e9) < 1100), None)
+            span = [(m, on * dt, dt) for tt, m, on, dt in series if g + 1.5 < tt <= min(g + 17.0, end_t) and m is not None]
+            mean = sum(m * w for m, w, _ in span) / sum(w for _, w, _ in span)
+            print("| `%s` | %.1f | %s | %s | %s | %.0f | %.1f | %s |" % (
                 r["id"], g - starts[0], "low" if before and sum(before) / len(before) < 0.3 else "high",
                 "–" if back is None else "%.1f" % (back - g),
-                "%.1f" % (end - g) if end else "to the end of the run (%.0f)" % (steps[-1][0] - g)))
+                "%.1f" % (fall - 1.0 - g) if fall else "run ends %.1f s after the gap" % (end_t - g),
+                mean, sum(dt for m, _, dt in span if m < 1100),
+                "%.1f" % (dip - g) if dip else "–"))
+    print("\nFrom the first GPU work of the run to the first fall: " + ", ".join("%.1f s (`%s`)" % (v, k) for k, v in first) + ".\n")
+
+
+def hold_steps_table():
+    """Inside the 20 s after a gap: the top state's share of a step against the GPU's busy share in that step."""
+    rows = []
+    for r, steps, starts, samples, hz, gaps in hold_runs():
+        top = f"P{len(hz) - 1}"
+        for (te, dur, gb, wait), s0 in zip(steps, starts):
+            since = min((s0 - g for g in gaps if g <= s0 + 1e-6), default=None)
+            if since is None or since < 1.0 or since + dur > 20.0 or gaps.index(max(g for g in gaps if g <= s0 + 1e-6)) == 0:
+                continue
+            sel = [x for x in samples if s0 <= x["t"] <= te]
+            tot = sum(x["dt"] for x in sel)
+            res = {}
+            for x in sel:
+                for n, v in x["GPUPH"]["res"].items():
+                    res[n] = res.get(n, 0.0) + v * x["dt"] / tot
+            on = {n: v for n, v in res.items() if n not in IDLE}
+            busy = sum(on.values())
+            rows.append((busy, on.get(top, 0.0) / busy, sum(hz[min(len(hz) - 1, int(n[1:]))] / 1e6 * v for n, v in on.items()) / busy, gb / wait, wait))
+    print("### Inside the 20 s after a gap: the clock follows the GPU's busy share\n")
+    print("Steps of the three runs above that lie wholly between 1 and 20 s after a gap taken at the low clock (%d steps)." % len(rows))
+    print("`busy` is the share of the step during which the GPU was powered on; the rest of the step it waited for reads.\n")
+    print("| GPU busy in the step | steps | top state (1578 MHz), share of on-time | on-time MHz | blocked on reads s | read GB/s |")
+    print("|---|---|---|---|---|---|")
+    for lo, hi in ((0.0, 0.64), (0.64, 0.68), (0.68, 0.73)):
+        b = [x for x in rows if lo <= x[0] < hi]
+        if b:
+            print("| %s | %d | %.0f %% (%.0f–%.0f) | %.0f (%.0f–%.0f) | %.2f | %.2f |" % (
+                "under 64 %" if lo == 0 else "%.0f–%.0f %%" % (100 * lo, 100 * hi), len(b), 100 * st.mean(x[1] for x in b),
+                100 * min(x[1] for x in b), 100 * max(x[1] for x in b), st.mean(x[2] for x in b), min(x[2] for x in b),
+                max(x[2] for x in b), st.mean(x[4] for x in b), st.mean(x[3] for x in b)))
     print()
 
 
@@ -292,6 +359,82 @@ def pipe_tables():
     for (steps, k, _, _, g), v in sorted(summary.items()):
         print("| %d | %d / %d | %s | %s | %s |" % (steps, k, 48 - k, g, ", ".join("%.1f%s" % (x[0], "†" if x[2] >= 2 else "") for x in v), ", ".join("%.0f" % x[1] for x in v)))
     print()
+
+
+def slow_read_table():
+    """M4 steps whose blocked-read rate fell: SSD temperature, CPU clock and CPU power in the same steps."""
+    rows = []
+    for r in [x for x in RUNS if x["kind"] in ("single", "pipe")]:
+        if r["kind"] == "single":
+            if r.get("mac", "m4") != "m4":
+                continue
+            log, soc = D / "single" / f"{r['id']}.log", D / "single" / f"{r['id']}.soc.jsonl.gz"
+            steps = [(float(m[1]), float(m[3]), float(m[4]), float(m[5])) for m in (SINGLE.match(l) for l in log.read_text().splitlines()) if m]
+        else:
+            log, soc = D / "pipe" / f"{r['id']}.r0.log", D / "pipe" / f"{r['id']}.m4.soc.jsonl.gz"
+            steps = [(float(m[1]), float(m[5]), float(m[7]), float(m[8])) for m in (PIPE.match(l) for l in log.read_text().splitlines()) if m]
+        samples, cpu_khz = [], []
+        with gzip.open(soc, "rt") as f:
+            for line in f:
+                d = json.loads(line)
+                if "meta" in d:
+                    hz, cpu_khz = d["dvfs_raw"].get("GPU", []), d["dvfs_raw"].get("PCPU", [])
+                elif "GPUPH" in d:
+                    samples.append(d)
+        for i, (te, dur, gb, wait) in enumerate(steps):
+            sel = [x for x in samples if te - dur <= x["t"] <= te]
+            nand = [x["temp_c"]["nand"] for x in samples if te - dur - 1.0 <= x["t"] <= te + 1.0 and x.get("temp_c") and "nand" in x["temp_c"]]
+            if wait < 0.3 or gb < 1 or not sel or not nand:
+                continue
+            tot = sum(x["dt"] for x in sel)
+            g = [(m, on * x["dt"]) for x in sel for m, on in (on_mhz(x, hz),) if m is not None]
+            p = {}
+            for x in sel:
+                for n, v in x["PCPU"]["res"].items():
+                    if n not in IDLE:
+                        p[n] = p.get(n, 0.0) + v * x["dt"] / tot
+            busy = sum(p.values())
+            rows.append({"id": r["id"], "i": i, "rate": gb / wait, "nand": max(nand), "r": r,
+                         "gpu": sum(m * w for m, w in g) / (sum(w for _, w in g) or 1e-9),
+                         "p_mhz": sum(cpu_khz[min(len(cpu_khz) - 1, int(n[1:].split("P")[0]))] / 1e3 * v for n, v in p.items()) / (busy or 1e-9),
+                         "p_busy": busy, "w_e": sum(x.get("W_ECPU", 0.0) * x["dt"] for x in sel) / tot})
+    top = [x for x in rows if x["gpu"] >= 1200]
+    slow, usual = [x for x in top if x["rate"] < 3.6], [x for x in top if x["rate"] >= 4.2]
+    print("### M4 steps with slow reads: what the trace shows in the same steps\n")
+    print("Every M4 step that read from the SSD in the traced runs above (M4 alone and two-Mac, %d runs), at a GPU clock" % len({x["id"] for x in rows}))
+    print("of 1200 MHz or more: %d steps. `slow` is a blocked-read rate under 3.6 GB/s, `usual` 4.2 GB/s or more.\n" % len(top))
+    print("| steps | n | read GB/s, median | NAND °C, min–max (median) | P-core clock while busy, MHz | P cores busy | E cores W |")
+    print("|---|---|---|---|---|---|---|")
+    for name, grp in (("slow", slow), ("usual", usual)):
+        print("| %s | %d | %.2f | %.0f–%.0f (%.0f) | %.0f | %.0f %% | %.2f |" % (
+            name, len(grp), st.median(x["rate"] for x in grp), min(x["nand"] for x in grp), max(x["nand"] for x in grp),
+            st.median(x["nand"] for x in grp), st.median(x["p_mhz"] for x in grp), 100 * st.mean(x["p_busy"] for x in grp), st.mean(x["w_e"] for x in grp)))
+    print("\nBy SSD temperature, all GPU clocks:\n")
+    print("| NAND °C | steps | slow | median GB/s |")
+    print("|---|---|---|---|")
+    for lo, hi in ((0, 45), (45, 50), (50, 55), (55, 61)):
+        b = [x for x in rows if lo <= x["nand"] < hi]
+        if b:
+            k = sum(1 for x in b if x["rate"] < 3.6)
+            print("| %s | %d | %d (%.0f %%) | %.2f |" % ("under 45" if lo == 0 else "%d–%d" % (lo, hi - (1 if hi == 61 else 0)), len(b), k, 100 * k / len(b), st.median(x["rate"] for x in b)))
+    quiet = {}
+    for x in top:
+        quiet.setdefault(x["id"], []).append(x)
+    print("\nRuns with two or more slow steps in which the E cores drew under 0.1 W in the slow steps:\n")
+    print("| run | slow steps | E cores W, slow steps | E cores W, usual steps | P cores busy, slow | P cores busy, usual |")
+    print("|---|---|---|---|---|---|")
+    for rid, grp in quiet.items():
+        s_, u_ = [x for x in grp if x["rate"] < 3.6], [x for x in grp if x["rate"] >= 4.2]
+        if len(s_) >= 2 and u_ and st.mean(x["w_e"] for x in s_) < 0.1:
+            print("| `%s` | %s | %.2f | %.2f | %.0f %% | %.0f %% |" % (rid, ", ".join(str(x["i"]) for x in s_), st.mean(x["w_e"] for x in s_),
+                                                                 st.mean(x["w_e"] for x in u_), 100 * st.mean(x["p_busy"] for x in s_), 100 * st.mean(x["p_busy"] for x in u_)))
+    same = {}
+    for x in rows:
+        r = x["r"]
+        if r["kind"] == "pipe" and r["steps"] == 14 and r["m4_layers"] == 29 and not r["gap_ms"] and r.get("cache_gib") == [0.6, 0.6]:
+            same.setdefault(x["id"], []).append(x)
+    print("\nThe same setting run %d times (two Macs, 0.6 / 0.6 GiB, M4 29 layers, no gap, same prompts): slow steps per run: %s.\n" % (
+        len(same), "; ".join("`%s` %s" % (rid.split("-")[0], ", ".join(str(x["i"]) for x in grp if x["rate"] < 3.6) or "none") for rid, grp in same.items())))
 
 
 def sweep_tables():
@@ -481,7 +624,9 @@ if __name__ == "__main__":
     longer_waits_probe()
     single_tables()
     hold_table()
+    hold_steps_table()
     pipe_tables()
+    slow_read_table()
     sweep_tables()
     budget_tables()
     planner_tables()

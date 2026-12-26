@@ -185,29 +185,45 @@ natural wait of 200 ms restarted the period. Every-step runs are the same under 
 ### After each gap: how long the top state lasted (M4 alone, one 200 ms gap per 21 s)
 
 Gap times are rebuilt from the step start times with the engine's rule (first step, then the first step
-that starts 21 s after the previous gap ended). `held` runs from the gap to the first 0.75 s spent
-with under 30 % of GPU on-time in the top state.
+that starts 21 s after the previous gap ended). `falls after` is the time from the gap to the first 2 s
+whose on-time GPU clock averages under 1100 MHz (the middle of those 2 s). The next two columns cover
+1.5 to 17 s after the gap: the on-time clock, and the seconds of samples under 1100 MHz.
+`first dip` is the measure an earlier version of this table called `held`: the first 0.75 s with under
+30 % of GPU on-time in the top state (1578 MHz).
 
-| run | gap at s | clock before the gap | top state back after s | held s |
-|---|---|---|---|---|
-| `h10-m4-single-gap200-e21` | 2.9 | high | 0.7 | 11.3 |
-| `h10-m4-single-gap200-e21` | 25.3 | low | 0.8 | 20.4 |
-| `h10-m4-single-gap200-e21` | 47.5 | low | 1.0 | 20.4 |
-| `h10-m4-single-gap200-e21` | 70.0 | low | 0.7 | to the end of the run (6) |
-| `h12-m4-single-gap200-e21` | 2.9 | high | 0.6 | 11.4 |
-| `h12-m4-single-gap200-e21` | 25.4 | low | 0.7 | 20.3 |
-| `h12-m4-single-gap200-e21` | 48.9 | low | 0.5 | 4.5 |
-| `h12-m4-single-gap200-e21` | 72.8 | low | 0.9 | to the end of the run (10) |
-| `h13-m4-single-gap200-e21-long` | 2.9 | high | 0.7 | 11.4 |
-| `h13-m4-single-gap200-e21-long` | 26.1 | low | 0.8 | 20.3 |
-| `h13-m4-single-gap200-e21-long` | 48.6 | low | 1.5 | 20.1 |
-| `h13-m4-single-gap200-e21-long` | 72.0 | low | 1.2 | 20.3 |
-| `h13-m4-single-gap200-e21-long` | 97.0 | low | 0.8 | 8.5 |
-| `h13-m4-single-gap200-e21-long` | 119.7 | low | 0.6 | 8.8 |
-| `h13-m4-single-gap200-e21-long` | 142.9 | low | 0.9 | 13.4 |
-| `h13-m4-single-gap200-e21-long` | 164.3 | low | 1.1 | 20.2 |
-| `h13-m4-single-gap200-e21-long` | 189.4 | low | 1.2 | 8.6 |
-| `h13-m4-single-gap200-e21-long` | 214.3 | high | 1.4 | 2.7 |
+| run | gap at s | clock before the gap | top state back after s | falls after s | MHz, 1.5–17 s after | s under 1100 MHz, 1.5–17 s after | first dip after s |
+|---|---|---|---|---|---|---|---|
+| `h10-m4-single-gap200-e21` | 2.9 | high | 0.7 | 12.1 | 1331 | 4.2 | 11.3 |
+| `h10-m4-single-gap200-e21` | 25.3 | low | 0.8 | 20.9 | 1529 | 0.0 | 20.4 |
+| `h10-m4-single-gap200-e21` | 47.5 | low | 1.0 | 20.6 | 1532 | 0.0 | 20.4 |
+| `h10-m4-single-gap200-e21` | 70.0 | low | 0.7 | run ends 6.5 s after the gap | 1540 | 0.0 | – |
+| `h12-m4-single-gap200-e21` | 2.9 | high | 0.6 | 12.2 | 1317 | 4.5 | 11.4 |
+| `h12-m4-single-gap200-e21` | 25.4 | low | 0.7 | 20.6 | 1501 | 0.0 | 20.3 |
+| `h12-m4-single-gap200-e21` | 48.9 | low | 0.5 | 21.0 | 1392 | 0.5 | 4.5 |
+| `h12-m4-single-gap200-e21` | 72.8 | low | 0.9 | run ends 9.6 s after the gap | 1530 | 0.0 | – |
+| `h13-m4-single-gap200-e21-long` | 2.9 | high | 0.7 | 11.9 | 1299 | 5.0 | 11.4 |
+| `h13-m4-single-gap200-e21-long` | 26.1 | low | 0.8 | 20.9 | 1513 | 0.0 | 20.3 |
+| `h13-m4-single-gap200-e21-long` | 48.6 | low | 1.5 | 20.7 | 1516 | 0.0 | 20.1 |
+| `h13-m4-single-gap200-e21-long` | 72.0 | low | 1.2 | 20.6 | 1472 | 0.0 | 20.3 |
+| `h13-m4-single-gap200-e21-long` | 97.0 | low | 0.8 | 20.0 | 1469 | 0.0 | 8.5 |
+| `h13-m4-single-gap200-e21-long` | 119.7 | low | 0.6 | 20.5 | 1408 | 0.5 | 8.8 |
+| `h13-m4-single-gap200-e21-long` | 142.9 | low | 0.9 | 20.9 | 1481 | 0.3 | 13.4 |
+| `h13-m4-single-gap200-e21-long` | 164.3 | low | 1.1 | 20.8 | 1501 | 0.0 | 20.2 |
+| `h13-m4-single-gap200-e21-long` | 189.4 | low | 1.2 | 21.0 | 1477 | 0.0 | 8.6 |
+| `h13-m4-single-gap200-e21-long` | 214.3 | high | 1.4 | run ends 11.0 s after the gap | 1446 | 0.3 | 2.7 |
+
+From the first GPU work of the run to the first fall: 20.7 s (`h10-m4-single-gap200-e21`), 20.7 s (`h12-m4-single-gap200-e21`), 20.4 s (`h13-m4-single-gap200-e21-long`).
+
+### Inside the 20 s after a gap: the clock follows the GPU's busy share
+
+Steps of the three runs above that lie wholly between 1 and 20 s after a gap taken at the low clock (57 steps).
+`busy` is the share of the step during which the GPU was powered on; the rest of the step it waited for reads.
+
+| GPU busy in the step | steps | top state (1578 MHz), share of on-time | on-time MHz | blocked on reads s | read GB/s |
+|---|---|---|---|---|---|
+| under 64 % | 6 | 34 % (23–46) | 1362 (1308–1414) | 2.61 | 3.21 |
+| 64–68 % | 34 | 68 % (48–94) | 1490 (1436–1544) | 1.84 | 4.53 |
+| 68–73 % | 17 | 88 % (67–98) | 1534 (1494–1551) | 1.65 | 4.70 |
 
 ## 3. M4 + M1 pipeline, traced (256 rows × 2 waves, 0.6 GiB slab per Mac, Wi-Fi)
 
@@ -280,6 +296,35 @@ The gap is set on the M4 only. tok/s, stage and idle are the engine's second-hal
 | 32 | 31 / 17 | off | 102.7 | 832 |
 | 32 | 31 / 17 | 200 ms / 3 s | 123.6 | 1464 |
 | 32 | 31 / 17 | 200 ms / 21 s | 125.6† | 1388 |
+
+### M4 steps with slow reads: what the trace shows in the same steps
+
+Every M4 step that read from the SSD in the traced runs above (M4 alone and two-Mac, 84 runs), at a GPU clock
+of 1200 MHz or more: 1356 steps. `slow` is a blocked-read rate under 3.6 GB/s, `usual` 4.2 GB/s or more.
+
+| steps | n | read GB/s, median | NAND °C, min–max (median) | P-core clock while busy, MHz | P cores busy | E cores W |
+|---|---|---|---|---|---|---|
+| slow | 57 | 3.03 | 40–57 (54) | 4330 | 25 % | 0.64 |
+| usual | 1263 | 4.75 | 35–60 (52) | 4315 | 26 % | 0.52 |
+
+By SSD temperature, all GPU clocks:
+
+| NAND °C | steps | slow | median GB/s |
+|---|---|---|---|
+| under 45 | 65 | 3 (5 %) | 4.74 |
+| 45–50 | 466 | 5 (1 %) | 4.76 |
+| 50–55 | 1014 | 31 (3 %) | 4.78 |
+| 55–60 | 226 | 24 (11 %) | 4.76 |
+
+Runs with two or more slow steps in which the E cores drew under 0.1 W in the slow steps:
+
+| run | slow steps | E cores W, slow steps | E cores W, usual steps | P cores busy, slow | P cores busy, usual |
+|---|---|---|---|---|---|
+| `h13-m4-single-gap200-e21-long` | 37, 38 | 0.05 | 0.20 | 25 % | 27 % |
+| `d7-b34-gap200` | 9, 10 | 0.05 | 0.05 | 21 % | 25 % |
+| `m0a-c0.6-0.6-b29-gap0` | 6, 7 | 0.05 | 0.05 | 22 % | 25 % |
+
+The same setting run 7 times (two Macs, 0.6 / 0.6 GiB, M4 29 layers, no gap, same prompts): slow steps per run: `d1` none; `h2` 9; `m0a` 6, 7; `m0b` 6, 7; `r01` 6, 13, 14; `r06` none; `r11` none.
 
 ## 4. Split sweep without the trace (`python -m experiments.four_mac`, cfabcb3, no gap)
 
