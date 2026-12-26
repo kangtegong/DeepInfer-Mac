@@ -1,0 +1,5 @@
+[07:27:33] download stopped
+[07:29:00] win-off sleep exit 0 | load { 0.55 1.06 1.36 }
+[07:30:28] win-on sleep exit 0 | load { 0.46 0.91 1.27 }
+[07:31:53] win-off sleep exit 0 | load { 0.45 0.83 1.20 }
+[07:31:55] download continued

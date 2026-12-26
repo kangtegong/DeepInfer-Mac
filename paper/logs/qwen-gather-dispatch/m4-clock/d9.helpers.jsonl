@@ -1,0 +1,3 @@
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798324055.279201, "t_end": 1798324140.561493, "loops": 2531259, "loops_per_s": 29681, "p_cpu_s": 6.228, "e_cpu_s": 0.0216, "p_ghz": 4.237, "e_ghz": 1.404, "cpu_share": 0.073}
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798324142.628931, "t_end": 1798324228.940224, "loops": 2559732, "loops_per_s": 29657, "p_cpu_s": 6.391, "e_cpu_s": 0.0204, "p_ghz": 4.237, "e_ghz": 1.496, "cpu_share": 0.074}
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798324231.0075939, "t_end": 1798324313.706655, "loops": 2458269, "loops_per_s": 29725, "p_cpu_s": 5.887, "e_cpu_s": 0.0223, "p_ghz": 4.15, "e_ghz": 1.616, "cpu_share": 0.071}
