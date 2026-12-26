@@ -1,0 +1,8 @@
+{"kind": "helper", "mode": "sleep", "t_start": 1798318624.95697, "t_end": 1798318681.422739, "loops": 1750553, "loops_per_s": 31002, "p_cpu_s": 1.847, "e_cpu_s": 0.0011, "p_ghz": 4.247, "e_ghz": 2.645, "cpu_share": 0.033}
+{"kind": "helper", "mode": "spin", "t_start": 1798318683.488362, "t_end": 1798318740.020878, "loops": 1665704330, "loops_per_s": 29464536, "p_cpu_s": 56.526, "e_cpu_s": 0.0049, "p_ghz": 3.944, "e_ghz": 2.756, "cpu_share": 1.0}
+{"kind": "helper", "mode": "sleep", "t_start": 1798318742.099189, "t_end": 1798318798.572736, "loops": 46584, "loops_per_s": 825, "p_cpu_s": 0.0, "e_cpu_s": 0.2625, "p_ghz": null, "e_ghz": 2.494, "cpu_share": 0.005}
+{"kind": "helper", "mode": "spin", "t_start": 1798318800.668373, "t_end": 1798318857.213804, "loops": 565318345, "loops_per_s": 9997595, "p_cpu_s": 0.0, "e_cpu_s": 53.8848, "p_ghz": null, "e_ghz": 2.803, "cpu_share": 0.953}
+{"kind": "helper", "mode": "sleep", "t_start": 1798318859.29708, "t_end": 1798318893.497924, "loops": 28503, "loops_per_s": 833, "p_cpu_s": 0.0, "e_cpu_s": 0.2082, "p_ghz": null, "e_ghz": 2.476, "cpu_share": 0.006}
+{"kind": "helper", "mode": "spin", "t_start": 1798318895.571263, "t_end": 1798318929.78598, "loops": 1029409446, "loops_per_s": 30086745, "p_cpu_s": 34.162, "e_cpu_s": 0.0375, "p_ghz": 3.945, "e_ghz": 2.751, "cpu_share": 1.0}
+{"kind": "helper", "mode": "spin", "t_start": 1798318931.902346, "t_end": 1798318963.627918, "loops": 305018350, "loops_per_s": 9614274, "p_cpu_s": 0.0, "e_cpu_s": 30.295, "p_ghz": null, "e_ghz": 2.771, "cpu_share": 0.955}
+{"kind": "helper", "mode": "sleep", "t_start": 1798318965.695947, "t_end": 1798318995.820642, "loops": 898878, "loops_per_s": 29839, "p_cpu_s": 2.106, "e_cpu_s": 0.0151, "p_ghz": 4.281, "e_ghz": 2.669, "cpu_share": 0.07}

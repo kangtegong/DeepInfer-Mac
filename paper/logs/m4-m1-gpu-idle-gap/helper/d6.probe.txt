@@ -1,0 +1,7 @@
+[gap-bench] GPU states (MHz): [0, 338, 618, 796, 928, 952, 1056, 1053, 1170, 1152, 1278, 1204, 1338, 1326, 1470, 1578]
+pattern        window       unit ms  duty | GPU MHz  top%   on   GPU W  max C  pressure
+io8            2-8 s         17.00  0.61 |  1557.6  98.4  0.709   8.68   52.3  0
+io8            after 25 s    55.10  0.83 |   485.7   0.0  0.873   1.71   46.8  0
+io8            ms per unit, each second: 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 19 37 52 56 53 47 53 60 53 57 49 53 59 53 65 53 54 54 61 58
+[gap-bench] io8: unit time x3.24 from seconds 2-8 to after second 25
+[gap-bench] wrote $WORK/out/d6.probe-none.json

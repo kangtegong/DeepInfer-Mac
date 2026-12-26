@@ -1,0 +1,1 @@
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798326510.663776, "t_end": 1798327067.112509, "loops": 17010066, "loops_per_s": 30569, "p_cpu_s": 27.227, "e_cpu_s": 0.0193, "p_ghz": 4.041, "e_ghz": 2.655, "cpu_share": 0.049}

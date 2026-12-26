@@ -1,0 +1,12 @@
+[05:56:05] download stopped
+[05:57:02] probe none exit 0 | load { 3.15 2.79 2.55 }
+[05:58:01] probe sleep exit 0 | load { 2.73 2.72 2.54 }
+[05:59:00] probe spin exit 0 | load { 2.85 2.75 2.57 }
+[05:59:58] probe sleep-bg exit 0 | load { 1.95 2.53 2.49 }
+[06:00:57] probe spin-bg exit 0 | load { 2.52 2.61 2.52 }
+[06:01:33] decode sleep-bg exit 0 | load { 2.80 2.66 2.55 }
+[06:02:09] decode spin exit 0 | load { 2.89 2.69 2.56 }
+[06:02:43] decode spin-bg exit 0 | load { 3.28 2.80 2.60 }
+[06:03:15] decode sleep exit 0 | load { 2.88 2.76 2.59 }
+[06:03:48] decode none exit 0 | load { 2.80 2.75 2.59 }
+[06:03:50] download continued

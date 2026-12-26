@@ -1,0 +1,21 @@
+[gap-bench] GPU states (MHz): [0, 338, 618, 796, 928, 952, 1056, 1053, 1170, 1152, 1278, 1204, 1338, 1326, 1470, 1578]
+pattern        window       unit ms  duty | GPU MHz  top%   on   GPU W  max C  pressure
+io8            2-8 s         16.93  0.63 |  1556.8  98.3  0.734   8.99   43.3  0
+io8            after 25 s    40.47  0.79 |   660.4   0.0  0.844   2.28   42.3  0
+io8            ms per unit, each second: 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 19 38 43 39 40 42 38 42 38 41 42 43 36 46 38 42 41 42 38 42
+[gap-bench] io8: unit time x2.39 from seconds 2-8 to after second 25
+[gap-bench] wrote $WORK/out/d5.probe-sleep400.json
+[gap-bench] GPU states (MHz): [0, 338, 618, 796, 928, 952, 1056, 1053, 1170, 1152, 1278, 1204, 1338, 1326, 1470, 1578]
+pattern        window       unit ms  duty | GPU MHz  top%   on   GPU W  max C  pressure
+io8            2-8 s         16.94  0.63 |  1556.4  98.3  0.736   8.73   47.1  0
+io8            after 25 s    36.50  0.77 |   731.9   0.0  0.834    2.6   46.4  0
+io8            ms per unit, each second: 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 20 35 33 37 30 33 41 43 38 35 36 37 30 38 37 38 34 37 38 37
+[gap-bench] io8: unit time x2.15 from seconds 2-8 to after second 25
+[gap-bench] wrote $WORK/out/d5.probe-sleep300.json
+[gap-bench] GPU states (MHz): [0, 338, 618, 796, 928, 952, 1056, 1053, 1170, 1152, 1278, 1204, 1338, 1326, 1470, 1578]
+pattern        window       unit ms  duty | GPU MHz  top%   on   GPU W  max C  pressure
+io8            2-8 s         16.88  0.63 |  1559.9  98.5  0.722   8.91   49.7  0
+io8            after 25 s    26.02  0.71 |  1012.2   0.4  0.775   4.13   51.6  0
+io8            ms per unit, each second: 18 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 19 29 23 24 29 29 25 27 24 28 26 26 25 29 26 26 27 26 23 26
+[gap-bench] io8: unit time x1.54 from seconds 2-8 to after second 25
+[gap-bench] wrote $WORK/out/d5.probe-sleep200.json

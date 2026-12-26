@@ -1,0 +1,10 @@
+[05:40:13] download stopped
+[05:40:49] plain exit 0 | AC Power | load { 2.86 2.19 2.47 } | swap used 4046.25M
+[05:41:21] ticker exit 0 | AC Power | load { 2.19 2.09 2.43 } | swap used 4046.25M
+[05:41:58] spec0 exit 0 | AC Power | load { 2.51 2.18 2.44 } | swap used 4038.25M
+[05:42:31] gap exit 0 | AC Power | load { 2.55 2.21 2.44 } | swap used 4030.25M
+[05:43:04] gap exit 0 | AC Power | load { 2.46 2.23 2.44 } | swap used 4014.25M
+[05:43:41] spec0 exit 0 | AC Power | load { 2.52 2.28 2.45 } | swap used 3926.25M
+[05:44:14] ticker exit 0 | AC Power | load { 1.94 2.17 2.40 } | swap used 3926.25M
+[05:44:49] plain exit 0 | AC Power | load { 2.17 2.21 2.40 } | swap used 3918.25M
+[05:44:51] download continued

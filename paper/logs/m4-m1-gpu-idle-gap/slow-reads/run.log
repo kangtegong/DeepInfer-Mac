@@ -1,0 +1,71 @@
+03:51:45 start smoke steps=6 head=384b5f1
+03:52:17 done  smoke rc=0 steps=7 reads=   21891
+03:54:14 download stopped
+03:54:21 start s1 steps=64 head=384b5f1
+03:58:12 done  s1 rc=0 steps=65 reads=  203976
+03:58:17 start s2 steps=64 head=384b5f1
+04:02:21 done  s2 rc=0 steps=65 reads=  203976
+04:02:24 CHAIN DONE s1 s2
+04:02:24 download continued
+04:05:03 download stopped
+04:05:11 start p1-qwen seconds=180 duty=1.0 span=0 files=48
+04:08:13 done  p1-qwen rc=0 reads=  223457
+04:08:30 start p2-ds seconds=180 duty=1.0 span=5 files=3
+04:11:33 done  p2-ds rc=0 reads=  231935
+04:11:33 CHAIN2 DONE
+04:11:33 download continued
+04:13:20 download stopped
+04:13:27 start p3-orig seconds=180 duty=1.0 span=0 files=48
+04:16:30 done  p3-orig rc=0 reads=  494797
+04:16:37 start p4-copy seconds=180 duty=1.0 span=0 files=48
+04:19:39 done  p4-copy rc=0 reads=  234400
+04:19:46 start p5-orig seconds=180 duty=1.0 span=0 files=48
+04:22:49 done  p5-orig rc=0 reads=  493255
+04:22:56 start p6-copy seconds=180 duty=1.0 span=0 files=48
+04:25:59 done  p6-copy rc=0 reads=  230672
+04:25:59 CHAIN3 DONE
+04:25:59 download continued
+04:27:10 download stopped
+04:27:17 start p7-orig seconds=180 duty=1.0 span=0 files=48
+04:30:20 done  p7-orig rc=0 reads=  203665
+04:30:27 start p8-copy seconds=180 duty=1.0 span=0 files=48
+04:33:29 done  p8-copy rc=0 reads=  224429
+04:33:36 start p9-orig seconds=180 duty=1.0 span=0 files=48
+04:36:39 done  p9-orig rc=0 reads=  211228
+04:36:46 start p10-copy seconds=180 duty=1.0 span=0 files=48
+04:39:49 done  p10-copy rc=0 reads=  219181
+04:39:49 CHAIN4 DONE
+04:39:49 download continued
+04:46:08 download stopped
+04:46:15 start p11-ds seconds=180 duty=1.0 span=5 files=3
+04:49:17 done  p11-ds rc=0 reads=  230601
+04:49:24 start p12-copy seconds=180 duty=1.0 span=0 files=48
+04:52:27 done  p12-copy rc=0 reads=  196558
+04:52:34 start p13-ds seconds=180 duty=1.0 span=5 files=3
+04:55:36 done  p13-ds rc=0 reads=  212604
+04:55:44 start p14-copy seconds=180 duty=1.0 span=0 files=48
+04:58:46 done  p14-copy rc=0 reads=  218704
+04:58:46 CHAIN5 DONE
+04:58:46 download continued
+05:01:07 download stopped
+05:01:14 start p15-copy seconds=180 duty=1.0 span=0 files=48
+05:04:17 done  p15-copy rc=0 reads=  204363
+05:04:24 start p16-wide seconds=180 duty=1.0 span=0 files=7
+05:07:26 done  p16-wide rc=0 reads=  231490
+05:07:33 start p17-orig seconds=180 duty=1.0 span=0 files=48
+05:10:36 done  p17-orig rc=0 reads=  215960
+05:10:43 start p18-wide seconds=180 duty=1.0 span=0 files=7
+05:13:45 done  p18-wide rc=0 reads=  228014
+05:13:45 CHAIN6 DONE
+05:13:45 download continued
+05:24:57 download stopped
+05:25:04 start p19-wide seconds=180 duty=1.0 span=0 files=7
+05:28:07 done  p19-wide rc=0 reads=  230647
+05:28:14 start p20-wide seconds=180 duty=1.0 span=0 files=7
+05:31:16 done  p20-wide rc=0 reads=  194789
+05:31:23 start p21-wide seconds=180 duty=1.0 span=0 files=7
+05:34:25 done  p21-wide rc=0 reads=  216802
+05:34:33 start p22-wide seconds=180 duty=1.0 span=0 files=7
+05:37:35 done  p22-wide rc=0 reads=  228651
+05:37:40 CHAIN7 DONE
+05:37:40 download continued

@@ -1,0 +1,124 @@
+{
+ "sets": {
+  "originals": {
+   "span_gb": 16.31,
+   "what": "the 48 Qwen expert files the engine reads, written Dec 24 and read by every engine run of this folder and of #41 since"
+  },
+  "copy": {
+   "span_gb": 16.31,
+   "passes_before": 0.0,
+   "what": "a byte copy of those 48 files, written Dec 27 04:12, read by nothing but these runs"
+  },
+  "DeepSeek, 15 GiB": {
+   "span_gb": 16.11,
+   "passes_before": 0.0,
+   "what": "the first 5 GiB of three DeepSeek-V4.1-Flash expert files (L00–L02), written Dec 27 by the converter, read by nothing but these runs"
+  },
+  "DeepSeek, 36 GB": {
+   "span_gb": 35.96,
+   "passes_before": 0.0,
+   "what": "seven other DeepSeek expert files (L03–L09), whole, written Dec 27 by the converter, read by nothing but these runs"
+  }
+ },
+ "runs": [
+  {
+   "tag": "p1-qwen",
+   "set": "originals"
+  },
+  {
+   "tag": "p2-ds",
+   "set": "DeepSeek, 15 GiB"
+  },
+  {
+   "tag": "p3-orig",
+   "set": "originals"
+  },
+  {
+   "tag": "p4-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p5-orig",
+   "set": "originals"
+  },
+  {
+   "tag": "p6-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p7-orig",
+   "set": "originals"
+  },
+  {
+   "tag": "p8-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p9-orig",
+   "set": "originals"
+  },
+  {
+   "tag": "p10-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p11-ds",
+   "set": "DeepSeek, 15 GiB"
+  },
+  {
+   "tag": "p12-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p13-ds",
+   "set": "DeepSeek, 15 GiB"
+  },
+  {
+   "tag": "p14-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p15-copy",
+   "set": "copy"
+  },
+  {
+   "tag": "p16-wide",
+   "set": "DeepSeek, 36 GB"
+  },
+  {
+   "tag": "p17-orig",
+   "set": "originals"
+  },
+  {
+   "tag": "p18-wide",
+   "set": "DeepSeek, 36 GB"
+  },
+  {
+   "tag": "p19-wide",
+   "set": "DeepSeek, 36 GB"
+  },
+  {
+   "tag": "p20-wide",
+   "set": "DeepSeek, 36 GB"
+  },
+  {
+   "tag": "p21-wide",
+   "set": "DeepSeek, 36 GB"
+  },
+  {
+   "tag": "p22-wide",
+   "set": "DeepSeek, 36 GB"
+  }
+ ],
+ "engine": [
+  "s1",
+  "s2"
+ ],
+ "timelines": [
+  [
+   "s2",
+   45,
+   85
+  ]
+ ]
+}

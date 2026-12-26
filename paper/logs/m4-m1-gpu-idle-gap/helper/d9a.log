@@ -1,0 +1,5 @@
+[07:25:55] download stopped
+[07:26:27] always exit 0 | load { 1.15 1.38 1.51 } | swap used 3478.56M
+[07:27:00] plain exit 0 | load { 1.07 1.33 1.49 } | swap used 3478.56M
+[07:27:31] always exit 0 | load { 0.85 1.25 1.45 } | swap used 3478.56M
+[07:27:33] download continued
