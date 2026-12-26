@@ -1,0 +1,2 @@
+[07:36:01] auto:0 exit 0 | AC Power | load { 2.27 2.73 3.13 } | swap used 274.69M | busiest: 96.9:mediaanalysisd 0.6:other 0.6:other
+[07:55:11] auto:1 exit 0 | AC Power | load { 2.86 2.60 2.83 } | swap used 289.44M | busiest: 0.5:other 0.4:other 0.4:python

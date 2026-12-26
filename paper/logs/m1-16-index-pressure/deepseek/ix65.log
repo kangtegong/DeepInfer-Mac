@@ -1,0 +1,4 @@
+[07:01:30] block:0 exit 0 | AC Power | load { 2.67 2.73 2.75 } | swap used 263.94M | busiest: 132.1:mediaanalysisd 6.1:other 3.4:other
+[07:05:41] block:1 exit 0 | AC Power | load { 3.65 3.22 2.96 } | swap used 255.94M | busiest: 149.3:mediaanalysisd 85.0:mds_stores 6.0:other
+[07:10:04] block:1 exit 0 | AC Power | load { 4.69 3.84 3.28 } | swap used 255.94M | busiest: 147.5:mediaanalysisd 93.9:mds_stores 4.7:other
+[07:14:26] block:0 exit 0 | AC Power | load { 4.60 3.92 3.43 } | swap used 257.38M | busiest: 150.4:mediaanalysisd 90.2:mds_stores 14.0:other

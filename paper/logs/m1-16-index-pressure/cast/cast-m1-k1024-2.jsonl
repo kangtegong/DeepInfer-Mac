@@ -1,0 +1,5 @@
+{"row": "none", "median_ms": 6.374, "min_ms": 6.123, "max_ms": 6.522, "ps_per_rounding": null, "out_sha": "79f0668006f6", "same_bits_as_bfloat": false}
+{"row": "bfloat", "median_ms": 14.345, "min_ms": 14.133, "max_ms": 14.373, "ps_per_rounding": 7.42, "out_sha": "4b91f22a06e8", "same_bits_as_bfloat": true}
+{"row": "half", "median_ms": 6.821, "min_ms": 6.594, "max_ms": 6.907, "ps_per_rounding": 0.42, "out_sha": "b9845a6fd2e7", "same_bits_as_bfloat": false}
+{"row": "int", "median_ms": 10.858, "min_ms": 10.764, "max_ms": 10.909, "ps_per_rounding": 4.18, "out_sha": "4b91f22a06e8", "same_bits_as_bfloat": true}
+{"summary": true, "device": "Apple M1", "mlx": "0.33.0", "n": 1048576, "k": 1024, "reps": 9, "bfloat_over_half": 17.84, "bfloat_over_int": 1.78}
