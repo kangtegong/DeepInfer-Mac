@@ -1,0 +1,8 @@
+[07:17:55] download stopped
+[07:18:24] plain exit 0 | load { 1.47 1.39 1.57 } | swap used 3526.56M
+[07:18:51] tick exit 0 | load { 1.66 1.44 1.58 } | swap used 3526.56M
+[07:19:17] sleep exit 0 | load { 1.36 1.39 1.56 } | swap used 3526.56M
+[07:19:43] sleep exit 0 | load { 1.44 1.41 1.56 } | swap used 3526.56M
+[07:20:09] tick exit 0 | load { 1.87 1.52 1.60 } | swap used 3526.56M
+[07:20:35] plain exit 0 | load { 1.92 1.56 1.61 } | swap used 3526.56M
+[07:20:37] download continued

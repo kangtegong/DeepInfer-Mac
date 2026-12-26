@@ -1,0 +1,2 @@
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798322006.4927318, "t_end": 1798322015.120385, "loops": 257953, "loops_per_s": 29898, "p_cpu_s": 0.303, "e_cpu_s": 0.009, "p_ghz": 3.077, "e_ghz": 1.962, "cpu_share": 0.036}
+{"kind": "helper", "mode": "sleep", "sleep_us": 20, "t_start": 1798322059.1278489, "t_end": 1798322067.6671202, "loops": 255032, "loops_per_s": 29866, "p_cpu_s": 0.302, "e_cpu_s": 0.0101, "p_ghz": 3.075, "e_ghz": 1.936, "cpu_share": 0.037}

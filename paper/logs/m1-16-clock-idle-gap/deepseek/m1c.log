@@ -1,0 +1,4 @@
+[06:56:19] plain exit 0 | AC Power | load { 3.14 2.84 2.80 } | swap used 263.94M | busiest: 193.8:mediaanalysisd 10.5:other 9.1:other
+[06:56:37] tick exit 0 | AC Power | load { 2.86 2.80 2.78 } | swap used 263.94M | busiest: 165.7:mediaanalysisd 20.5:other 14.7:other
+[06:56:56] tick exit 0 | AC Power | load { 2.88 2.81 2.79 } | swap used 263.94M | busiest: 182.1:mediaanalysisd 8.8:other 8.1:other
+[06:57:15] plain exit 0 | AC Power | load { 2.68 2.77 2.77 } | swap used 263.94M | busiest: 179.2:mediaanalysisd 39.1:other 24.9:other
