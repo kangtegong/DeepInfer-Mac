@@ -1,0 +1,35 @@
+[12-27 03:19:40] download stopped | AC Power | swap used 2163.12M | load { 1.61 2.09 2.23 } | input idle 204 s
+[12-27 03:19:40] start | head 5ec124b | cpu_warm.py c4378b17ab08 | 15.7.9 | Mac16,1 | AC Power | swap used 2163.12M | load { 1.61 2.09 2.23 } | input idle 204 s
+[12-27 03:20:13] c9 off r1 exit 0 | AC Power | swap used 2163.12M | load { 1.64 2.06 2.21 } | input idle 237 s
+[12-27 03:20:42] c9 tick r1 exit 0 | AC Power | swap used 2163.12M | load { 1.35 1.96 2.17 } | input idle 266 s
+[12-27 03:21:11] c9 read r1 exit 0 | AC Power | swap used 2163.12M | load { 1.44 1.93 2.15 } | input idle 296 s
+[12-27 03:22:01] c4 off r1 exit 0 | AC Power | swap used 2163.12M | load { 1.62 1.90 2.13 } | input idle 346 s
+[12-27 03:22:51] c4 tick r1 exit 0 | AC Power | swap used 2163.12M | load { 1.42 1.79 2.07 } | input idle 395 s
+[12-27 03:23:39] c4 read r1 exit 0 | AC Power | swap used 2163.12M | load { 1.55 1.76 2.05 } | input idle 443 s
+[12-27 03:24:28] c4 read r2 exit 0 | AC Power | swap used 2163.12M | load { 1.61 1.75 2.02 } | input idle 492 s
+[12-27 03:25:15] c4 tick r2 exit 0 | AC Power | swap used 2163.12M | load { 1.32 1.65 1.97 } | input idle 539 s
+[12-27 03:26:05] c4 off r2 exit 0 | AC Power | swap used 2163.12M | load { 2.06 1.82 2.01 } | input idle 590 s
+[12-27 03:26:35] c9 read r2 exit 0 | AC Power | swap used 2155.12M | load { 2.20 1.88 2.03 } | input idle 620 s
+[12-27 03:27:06] c9 tick r2 exit 0 | AC Power | swap used 2155.12M | load { 2.09 1.89 2.02 } | input idle 651 s
+[12-27 03:27:36] c9 off r2 exit 0 | AC Power | swap used 2155.12M | load { 2.24 1.93 2.03 } | input idle 681 s
+[12-27 03:27:36] driver part done | AC Power | swap used 2155.12M | load { 2.24 1.93 2.03 } | input idle 681 s
+[12-27 03:27:37] kw_power p1 off exit 1 | AC Power | swap used 2155.12M | load { 2.24 1.93 2.03 } | input idle 681 s
+[12-27 03:27:47] kw_power p1 tick exit 1 | AC Power | swap used 2155.12M | load { 2.04 1.90 2.02 } | input idle 692 s
+[12-27 03:27:58] kw_power p2 tick exit 1 | AC Power | swap used 2155.12M | load { 1.96 1.89 2.01 } | input idle 702 s
+[12-27 03:28:08] kw_power p2 off exit 1 | AC Power | swap used 2155.12M | load { 1.74 1.84 1.99 } | input idle 712 s
+[12-27 03:28:18] end | AC Power | swap used 2155.12M | load { 1.55 1.80 1.98 } | input idle 723 s
+[12-27 03:28:18] download continued | AC Power | swap used 2155.12M | load { 1.55 1.80 1.98 } | input idle 723 s
+[12-27 03:29:03] download stopped | AC Power | swap used 2155.12M | load { 1.39 1.71 1.94 } | input idle 768 s
+[12-27 03:31:02] kw_power p1 off exit 0 | AC Power | swap used 2155.12M | load { 1.50 1.67 1.89 } | input idle 887 s
+[12-27 03:33:09] kw_power p1 tick exit 0 | AC Power | swap used 2155.12M | load { 1.16 1.51 1.79 } | input idle 1013 s
+[12-27 03:35:15] kw_power p2 tick exit 0 | AC Power | swap used 2155.12M | load { 1.01 1.28 1.65 } | input idle 1139 s
+[12-27 03:37:23] kw_power p2 off exit 0 | AC Power | swap used 2155.12M | load { 1.33 1.35 1.63 } | input idle 1267 s
+[12-27 03:37:33] kw end | AC Power | swap used 2155.12M | load { 1.27 1.34 1.62 } | input idle 1278 s
+[12-27 03:37:33] download continued | AC Power | swap used 2155.12M | load { 1.27 1.34 1.62 } | input idle 1278 s
+[12-27 03:39:16] download stopped | AC Power | swap used 2155.12M | load { 1.85 1.47 1.63 } | input idle 1380 s
+[12-27 03:41:33] kw_power q1 off exit 0 | AC Power | swap used 2155.12M | load { 1.73 1.57 1.65 } | input idle 1518 s
+[12-27 03:43:52] kw_power q1 tick exit 0 | AC Power | swap used 2155.12M | load { 1.57 1.56 1.63 } | input idle 1656 s
+[12-27 03:46:12] kw_power q2 tick exit 0 | AC Power | swap used 2147.12M | load { 1.72 1.59 1.63 } | input idle 1797 s
+[12-27 03:48:46] kw_power q2 off exit 0 | AC Power | swap used 2147.12M | load { 1.74 1.65 1.65 } | input idle 1950 s
+[12-27 03:48:56] kw end | AC Power | swap used 2147.12M | load { 1.57 1.62 1.63 } | input idle 1960 s
+[12-27 03:48:56] download continued | AC Power | swap used 2147.12M | load { 1.57 1.62 1.63 } | input idle 1960 s

@@ -1,0 +1,10 @@
+[04:40:46] download stopped
+[04:41:14] plain 9  exit 0 | AC Power | load { 2.68 2.61 2.10 } | swap used 2139.12M
+[04:41:40] plain 9 --spin 1 --spin-kind sleep --spin-gate gpu --spin-sleep-us 50 exit 0 | AC Power | load { 2.79 2.66 2.13 } | swap used 2139.12M
+[04:42:25] plain 4  exit 0 | AC Power | load { 2.79 2.70 2.17 } | swap used 2139.12M
+[04:43:07] plain 4 --spin 1 --spin-kind sleep --spin-gate gpu --spin-sleep-us 50 exit 0 | AC Power | load { 2.81 2.71 2.19 } | swap used 2139.12M
+[04:43:47] plain 4 --spin 1 --spin-kind sleep --spin-gate gpu --spin-sleep-us 50 exit 0 | AC Power | load { 3.16 2.82 2.26 } | swap used 2139.12M
+[04:44:29] plain 4  exit 0 | AC Power | load { 3.65 2.98 2.34 } | swap used 2139.12M
+[04:44:56] plain 9 --spin 1 --spin-kind sleep --spin-gate gpu --spin-sleep-us 50 exit 0 | AC Power | load { 3.35 2.98 2.36 } | swap used 2139.12M
+[04:45:23] plain 9  exit 0 | AC Power | load { 2.97 2.92 2.36 } | swap used 2139.12M
+[04:45:23] download continued

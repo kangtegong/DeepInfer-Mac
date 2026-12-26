@@ -5,7 +5,7 @@
 probe/    clock_gap_probe.py --json, one file per run (no model); probe/m4/: the same check on a base M4
 model/    decode_sections_ctl.py and decode_sections_op.py: one prompt, 63 decoded tokens, 9 GiB unless a row says otherwise
 microburst/  microburst_cpu_gpu.py, one JSON per process (no model)
-engine/   the shipped driver (repro, tickperiod) and kw_power.py (smoke) with DEEPINFER_KEEP_WARM unset / tick / 1
+engine/   the shipped driver (repro, tickperiod, final; m4: a base M4) and kw_power.py (smoke; m4-clock: a base M4) with DEEPINFER_KEEP_WARM unset / tick / 1
 """
 import json
 import re
@@ -193,10 +193,10 @@ def e_share(rs):
     return mean(r["main_cores"]["e"]["cpu_s"] / max(1e-9, r["main_cores"]["e"]["cpu_s"] + r["main_cores"]["p"]["cpu_s"]) for r in rs)
 
 
-def operating_table():
-    """ctlE, ctlF: the waits for Metal. A wait over 0.2 ms is a real one; the rest return at once because the array was already evaluated."""
+def operating_table(names=("ctlE", "ctlF")):
+    """ctlE, ctlF (M1) or m4E (base M4): the waits for Metal. A wait over 0.2 ms is a real one; the rest return at once because the array was already evaluated."""
     rows = defaultdict(list)
-    for name in ("ctlE", "ctlF"):
+    for name in names:
         for r in records(MODEL / f"{name}.jsonl"):
             if "decode_s" in r and r.get("metal_wait_us"):
                 rows[(r["cache_gib"], bool(r["spin"]))].append(r)
@@ -209,7 +209,22 @@ def operating_table():
         out.append(f"| {cache:g} | {'sleeps of 50 µs' if helper else 'none'} | {len(rs)} | {mean(tok_s(r) for r in rs):.2f} | {mean(r['main_cores']['p']['ghz'] for r in rs):.2f} | "
                    f"{mean(real) / n:.0f} | {mean(r['metal_wait_us']['p75'] for r in rs) / 1000:.2f} | {mean(1e3 * r['main_cpu_s'] / w for r, w in zip(rs, real)):.2f} | "
                    f"{mean(r['misses'] for r in rs) / n:.1f} | {mean(r['spec_gib'] for r in rs):.1f} |")
-    return "\n".join(out) if rows else "(no ctlE/ctlF)"
+    return "\n".join(out) if rows else f"(no {'/'.join(names)})"
+
+
+def cycles_table():
+    """The compute thread's work in cycles at 9 GiB: the helper changes the time the cycles take, not their number."""
+    out = ["| Mac | helper | runs | compute thread: billion cycles | its CPU s | decode s |", "|---|---|---:|---:|---:|---:|"]
+    for mac, names in (("M1", ("ctlE", "ctlF")), ("base M4", ("m4E",))):
+        groups = defaultdict(list)
+        for (_, cache, label), rs in model_rows(names).items():
+            if cache == 9:
+                groups[label or "none"] += rs
+        for label, rs in sorted(groups.items()):
+            cycles = mean(sum(c["cpu_s"] * (c["ghz"] or 0) for c in r["main_cores"].values()) for r in rs)
+            cpu = mean(sum(c["cpu_s"] for c in r["main_cores"].values()) for r in rs)
+            out.append(f"| {mac} | {label} | {len(rs)} | {cycles:.2f} | {cpu:.2f} | {mean(r['decode_s'] for r in rs):.2f} |")
+    return "\n".join(out)
 
 
 def readahead_table():
@@ -259,6 +274,51 @@ def repro_table(folder="repro"):
         off, tick, read = (rows[g, a] for a in ("off", "tick", "read"))
         out.append(f"| {g:g} | {mean(off):.2f} | {mean(tick):.2f} ({pct(mean(tick) / mean(off) - 1)}) | {mean(read):.2f} ({pct(mean(read) / mean(off) - 1)}) | {len(off)} |")
     return "\n".join(out + ["", f"distinct output token sequences per prompt: {dict((k, len(v)) for k, v in sorted(seqs.items()))}"])
+
+
+def m4_clock_table():
+    """kw_power.py on the base M4 (engine/m4-clock): the compute thread's clock with and without the helper."""
+    folder = ENGINE / "m4-clock"
+    if not folder.exists():
+        return "(no engine/m4-clock)"
+    out = ["| cache GiB | helper | requests | decode tok/s, pass 1 / 2 | compute thread on P cores, GHz, pass 1 / 2 | its CPU time on E cores | its CPU per token, ms | process busy cores | P cluster: share of time on, mean GHz | P-cluster W |",
+           "|---:|---|---:|---|---|---:|---:|---:|---|---:|"]
+    seqs = defaultdict(set)
+    for cache, prefix, trace in ((9, "p", "soc-9.jsonl"), (4, "q", "soc-4.jsonl")):
+        soc, table = [], []
+        for line in open(folder / trace):
+            d = json.loads(line)
+            if "meta" in d:
+                table = d["dvfs_raw"]["PCPU"]
+            elif "PCPU" in d:
+                soc.append(d)
+        base = None
+        for arm, label in (("off", "unset"), ("tick", "`DEEPINFER_KEEP_WARM=tick`")):
+            speed, ghz, n, cpu_p, cpu_e, toks, busy, wall, sel = [], [], 0, 0.0, 0.0, 0, 0.0, 0.0, []
+            for pas in (1, 2):
+                timed = [r for r in records(folder / f"{prefix}{pas}-{arm}.jsonl") if r.get("kind") == "run" and r.get("phase") == "timed"]
+                for r in timed:
+                    seqs[cache, r["case"]].add(tuple(r["tokens"]))
+                t = sum(len(r["tokens"]) - 1 for r in timed)
+                perf = [r["compute_thread"]["performance"] for r in timed]
+                speed.append(t / sum(r["decode_s"] for r in timed))
+                ghz.append(sum(x["cycles"] for x in perf) / sum(x["cpu_s"] for x in perf) / 1e9)
+                n += len(timed); toks += t
+                cpu_p += sum(x["cpu_s"] for x in perf); cpu_e += sum(r["compute_thread"]["efficiency"]["cpu_s"] for r in timed)
+                busy += sum(r["process_cpu_s"] for r in timed); wall += sum(r["seconds"] for r in timed)
+                sel += [x for x in soc if timed[0]["t_start"] <= x["t"] <= timed[-1]["t_end"]]
+            tot = sum(x["dt"] for x in sel)
+            res = defaultdict(float)
+            for x in sel:
+                for k, v in x["PCPU"]["res"].items():
+                    res[k] += v * x["dt"] / tot
+            on = {k: v for k, v in res.items() if k not in ("OFF", "IDLE", "DOWN")}
+            on_ghz = sum(table[min(len(table) - 1, int(k[1:].split("P")[0]))] / 1e6 * v for k, v in on.items()) / sum(on.values())
+            base = base or mean(speed)
+            gain = "" if arm == "off" else f" ({pct(mean(speed) / base - 1)})"
+            out.append(f"| {cache} | {label} | {n} | {speed[0]:.2f} / {speed[1]:.2f}{gain} | {ghz[0]:.2f} / {ghz[1]:.2f} | {cpu_e / (cpu_e + cpu_p):.0%} | {1e3 * (cpu_p + cpu_e) / toks:.1f} | {busy / wall:.2f} | {sum(on.values()):.0%}, {on_ghz:.2f} | {sum(x['W_PCPU'] * x['dt'] for x in sel) / tot:.1f} |")
+    distinct = {f"{c} GiB {case}": len(v) for (c, case), v in sorted(seqs.items())}
+    return "\n".join(out + ["", f"distinct output token sequences per cache size and prompt: {distinct}"])
 
 
 def tick_period_table():
@@ -345,9 +405,13 @@ if __name__ == "__main__":
     print("### With the model: how the process was launched (9 GiB, no helper)\n"); print(launch_table()); print()
     print(f"distinct output token sequences over every run above: {sequences}\n")
     print("### Where decode sits\n"); print(operating_table()); print()
+    print("### Where decode sits on a base M4\n"); print(operating_table(("m4E",))); print()
+    print("### The compute thread's cycles at 9 GiB, both Macs\n"); print(cycles_table()); print()
     print("### Read-ahead off\n"); print(readahead_table()); print()
     print("### The shipped driver, helper as shipped (sleeps of 20 µs)\n"); print(repro_table("final")); print()
     print("### Tick period (9 GiB, shipped driver)\n"); print(tick_period_table()); print()
+    print("### The shipped driver on a base M4\n"); print(repro_table("m4")); print()
+    print("### The compute thread's clock on a base M4 (kw_power.py)\n"); print(m4_clock_table()); print()
     print("### The shipped driver, first session (sleeps of 50 µs)\n"); print(repro_table()); print()
     print("### Micro-burst: CPU or GPU\n"); print(microburst_table()); print()
     print("### Decode with the GPU kept busy (9 GiB, ssh)\n"); print(gpuwarm_table())

@@ -127,6 +127,24 @@ distinct output token sequences over every run above: 1
 | 4 | none | 4 | 6.67 | 3.04 | 48 | 1.11 | 0.77 | 53.3 | 6.8 |
 | 4 | sleeps of 50 µs | 4 | 6.81 | 3.11 | 48 | 1.06 | 0.76 | 54.4 | 6.8 |
 
+### Where decode sits on a base M4
+
+| cache GiB | helper | runs | decode tok/s | compute thread on P cores, GHz | waits for Metal over 0.2 ms, per token | their median, ms | compute-thread CPU per such wait, ms | experts read on demand, per token | read ahead in background threads, GiB |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 9 | none | 4 | 12.97 | 3.31 | 48 | 0.69 | 0.46 | 11.8 | 1.0 |
+| 9 | sleeps of 50 µs | 4 | 13.86 | 4.10 | 48 | 0.74 | 0.39 | 12.0 | 1.0 |
+| 4 | none | 4 | 6.18 | 3.72 | 48 | 1.57 | 0.60 | 52.1 | 6.9 |
+| 4 | sleeps of 50 µs | 4 | 6.80 | 4.10 | 48 | 1.39 | 0.54 | 53.2 | 6.9 |
+
+### The compute thread's cycles at 9 GiB, both Macs
+
+| Mac | helper | runs | compute thread: billion cycles | its CPU s | decode s |
+|---|---|---:|---:|---:|---:|
+| M1 | none | 4 | 5.50 | 4.23 | 9.16 |
+| M1 | sleeps of 50 µs | 4 | 5.05 | 1.62 | 5.86 |
+| base M4 | none | 4 | 4.65 | 1.41 | 4.86 |
+| base M4 | sleeps of 50 µs | 4 | 4.81 | 1.17 | 4.54 |
+
 ### Read-ahead off
 
 | cache GiB | read-ahead | helper | runs | decode tok/s | compute thread on P cores, GHz | its CPU time on E cores | experts read on demand, per token | read ahead in background threads, GiB |
@@ -158,6 +176,26 @@ distinct output token sequences per prompt: {'code': 1, 'explain': 1, 'story': 1
 | `DEEPINFER_KEEP_WARM=1`, 16 KiB reads (every 57 µs) | 8 | 11.95 (10.43–13.24) | +53% |
 
 distinct output token sequences per prompt: {'code': 1, 'explain': 1, 'story': 1, 'zh': 1}
+
+### The shipped driver on a base M4
+
+| cache GiB | decode tok/s: unset | `DEEPINFER_KEEP_WARM=tick` | `DEEPINFER_KEEP_WARM=1` | requests per arm |
+|---:|---:|---:|---:|---:|
+| 4 | 7.19 | 7.76 (+8%) | 7.81 (+9%) | 8 |
+| 9 | 17.39 | 17.63 (+1%) | 17.73 (+2%) | 8 |
+
+distinct output token sequences per prompt: {'code': 1, 'explain': 1, 'story': 1, 'zh': 1}
+
+### The compute thread's clock on a base M4 (kw_power.py)
+
+| cache GiB | helper | requests | decode tok/s, pass 1 / 2 | compute thread on P cores, GHz, pass 1 / 2 | its CPU time on E cores | its CPU per token, ms | process busy cores | P cluster: share of time on, mean GHz | P-cluster W |
+|---:|---|---:|---|---|---:|---:|---:|---|---:|
+| 9 | unset | 16 | 17.94 / 18.07 | 3.86 / 3.86 | 0% | 18.1 | 0.38 | 38%, 4.02 | 2.0 |
+| 9 | `DEEPINFER_KEEP_WARM=tick` | 16 | 18.39 / 18.47 (+2%) | 3.96 / 3.97 | 0% | 18.0 | 0.44 | 80%, 4.41 | 2.9 |
+| 4 | unset | 11 | 6.30 / 6.62 | 3.48 / 3.35 | 0% | 30.7 | 0.26 | 28%, 3.63 | 1.2 |
+| 4 | `DEEPINFER_KEEP_WARM=tick` | 12 | 7.70 / 7.54 (+18%) | 4.03 / 4.01 | 0% | 25.9 | 0.28 | 65%, 4.43 | 2.4 |
+
+distinct output token sequences per cache size and prompt: {'4 GiB code': 1, '4 GiB explain': 1, '4 GiB history': 1, '4 GiB science': 1, '4 GiB story': 1, '4 GiB zh': 1, '9 GiB code': 1, '9 GiB explain': 1, '9 GiB history': 1, '9 GiB science': 1, '9 GiB story': 1, '9 GiB zh': 1}
 
 ### The shipped driver, first session (sleeps of 50 µs)
 
