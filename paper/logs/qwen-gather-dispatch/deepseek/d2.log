@@ -1,0 +1,10 @@
+[05:47:55] download stopped
+[05:48:59] asis 8 GiB  exit 0 | AC Power | load { 2.76 2.31 2.37 } | swap used 3750.25M
+[05:49:53] win 8 GiB --window exit 0 | AC Power | load { 2.39 2.29 2.36 } | swap used 3742.25M
+[05:50:48] asis 4 GiB  exit 0 | AC Power | load { 2.61 2.36 2.38 } | swap used 3710.25M
+[05:51:43] win 4 GiB --window exit 0 | AC Power | load { 2.24 2.31 2.36 } | swap used 3694.25M
+[05:52:38] win 4 GiB --window exit 0 | AC Power | load { 2.18 2.28 2.34 } | swap used 3686.25M
+[05:53:32] asis 4 GiB  exit 0 | AC Power | load { 3.02 2.48 2.41 } | swap used 3646.25M
+[05:54:28] win 8 GiB --window exit 0 | AC Power | load { 3.34 2.67 2.48 } | swap used 3606.25M
+[05:55:30] asis 8 GiB  exit 0 | AC Power | load { 3.26 2.72 2.51 } | swap used 3606.25M
+[05:55:32] download continued
