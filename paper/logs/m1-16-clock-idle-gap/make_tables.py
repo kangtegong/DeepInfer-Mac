@@ -2,7 +2,7 @@
 
   python make_tables.py
 
-probe/    clock_gap_probe.py --json, one file per run (no model)
+probe/    clock_gap_probe.py --json, one file per run (no model); probe/m4/: the same check on a base M4
 model/    decode_sections_ctl.py and decode_sections_op.py: one prompt, 63 decoded tokens, 9 GiB unless a row says otherwise
 microburst/  microburst_cpu_gpu.py, one JSON per process (no model)
 engine/   the shipped driver (repro, tickperiod) and kw_power.py (smoke) with DEEPINFER_KEEP_WARM unset / tick / 1
@@ -73,6 +73,31 @@ def probe_tables():
                 "| work per burst | " + " | ".join("no sleep" if g == 0 else f"sleep {g:g} µs" for g in gaps) + " |", "|---:|" + "---|" * len(gaps)]
         for b in bursts:
             out.append(f"| {b:g} ms | " + " | ".join(probe_cell(runs, n, (b, g)) for g in gaps) + " |")
+    return "\n".join(out)
+
+
+def probe_m4_table():
+    """One column pair per run: the idle time differs from run to run at the same sleep asked."""
+    cols = []
+    for path in sorted((PROBE / "m4").glob("*.md")):
+        rows, setup = {}, None
+        for r in records(path):
+            if r["kind"] == "setup":
+                setup = r
+            else:
+                rows[(r["burst_ms"], r["gap_us"])] = r
+        if setup and rows:
+            cols.append((path.stem, setup, rows))
+    if not cols:
+        return "(no probe/m4)"
+    out = ["| run | Mac | launched from | helper | main thread QoS |", "|---|---|---|---|---|"]
+    for name, s, _ in cols:
+        out.append(f"| {name} | {s['model']} ({s['chip']}), macOS {s['macos']} | {s['launched_from']} | {s['helper']} | {s.get('main_thread_qos', '-')} |")
+    gaps = sorted({k[1] for _, _, rows in cols for k in rows if k[0] == 0.3})
+    out += ["", "| sleep asked, µs | " + " | ".join(f"{name}: idle per cycle, µs | {name}" for name, _, _ in cols) + " |", "|---:|" + "---:|---|" * len(cols)]
+    for g in gaps:
+        cells = [f"{rows[(0.3, g)]['idle_us']:.0f} | {probe_cell({name: [rows]}, name, (0.3, g))}" if (0.3, g) in rows else "- | -" for name, _, rows in cols]
+        out.append(f"| {g:g} | " + " | ".join(cells) + " |")
     return "\n".join(out)
 
 
@@ -313,6 +338,7 @@ def gpuwarm_table():
 
 if __name__ == "__main__":
     print("### No model: clock against idle time\n"); print(probe_tables()); print()
+    print("### No model, base M4: clock against idle time\n"); print(probe_m4_table()); print()
     controls, doses, sequences = controls_table()
     print("### With the model: what the helper does (9 GiB, ssh)\n"); print(controls); print()
     print("### With the model: how often the helper wakes (9 GiB, ssh)\n"); print(doses); print()

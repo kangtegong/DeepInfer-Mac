@@ -52,6 +52,31 @@ Grid `ssh-grid`: launched from launchd, helper: none.
 | 3 ms | 3.17 GHz, ×1.00 | 3.17 GHz, ×1.00 | 2.73 GHz, ×1.16 | 2.26 GHz, ×1.40 | 2.11 GHz, ×1.50 | 1.07 GHz, 89% on P, ×3.04 |
 | 10 ms | 3.20 GHz, ×1.00 | 3.15 GHz, ×1.02 | 3.15 GHz, ×1.02 | 3.16 GHz, ×1.01 | 3.18 GHz, ×1.00 | 3.13 GHz, ×1.02 |
 
+### No model, base M4: clock against idle time
+
+| run | Mac | launched from | helper | main thread QoS |
+|---|---|---|---|---|
+| app-none-1 | Mac16,1 (Apple M4), macOS 15.7.9 | desktop-app | none | 0x21 |
+| app-none-2 | Mac16,1 (Apple M4), macOS 15.7.9 | desktop-app | none | 0x21 |
+| app-tick50 | Mac16,1 (Apple M4), macOS 15.7.9 | desktop-app | sleeps of 50 us in a thread | 0x21 |
+
+| sleep asked, µs | app-none-1: idle per cycle, µs | app-none-1 | app-none-2: idle per cycle, µs | app-none-2 | app-tick50: idle per cycle, µs | app-tick50 |
+|---:|---:|---|---:|---|---:|---|
+| 0 | 0 | 4.03 GHz, ×1.00 | 0 | 4.02 GHz, ×1.00 | 0 | 4.01 GHz, ×1.00 |
+| 20 | 35 | 4.03 GHz, ×1.01 | 30 | 4.02 GHz, ×1.00 | 30 | 3.94 GHz, ×1.03 |
+| 50 | 81 | 4.03 GHz, ×1.00 | 69 | 4.00 GHz, ×1.01 | 69 | 3.95 GHz, ×1.02 |
+| 100 | 156 | 4.06 GHz, ×0.99 | 131 | 4.02 GHz, ×1.00 | 132 | 3.98 GHz, ×1.02 |
+| 150 | 232 | 2.74 GHz, 90% on P, ×1.55 | 194 | 4.02 GHz, ×1.00 | 193 | 3.98 GHz, ×1.01 |
+| 200 | 310 | 3.34 GHz, 6% on P, ×3.45 | 259 | 2.67 GHz, 51% on P, ×2.03 | 233 | 4.10 GHz, ×0.98 |
+| 300 | 465 | E cores, ×4.33 | 385 | 2.44 GHz, 19% on P, ×3.10 | 345 | 4.15 GHz, 98% on P, ×0.99 |
+| 400 | 530 | E cores, ×4.03 | 511 | E cores, ×4.37 | 435 | 4.23 GHz, ×0.95 |
+| 500 | 637 | E cores, ×4.39 | 637 | E cores, ×4.43 | 553 | 4.28 GHz, ×0.93 |
+| 750 | 947 | E cores, ×4.27 | 949 | E cores, ×4.50 | 828 | 4.28 GHz, 98% on P, ×0.95 |
+| 1000 | 1261 | 3.05 GHz, 13% on P, ×3.43 | 1262 | E cores, ×4.77 | 1046 | 4.29 GHz, ×0.93 |
+| 2000 | 2517 | E cores, ×4.06 | 2501 | E cores, ×4.91 | 2236 | 4.32 GHz, ×0.93 |
+| 5000 | 6119 | E cores, ×4.58 | 6126 | E cores, ×5.40 | 5259 | 4.24 GHz, ×0.95 |
+| 20000 | 23167 | E cores, ×4.69 | 23502 | E cores, ×5.51 | 21157 | 4.30 GHz, ×0.94 |
+
 ### With the model: what the helper does (9 GiB, ssh)
 
 | helper | runs | decode tok/s | compute thread on P cores, GHz | its CPU time on E cores | its CPU s | helper wakes per s | process system CPU s |
