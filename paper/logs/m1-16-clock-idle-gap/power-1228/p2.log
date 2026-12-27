@@ -1,0 +1,6 @@
+[12-28 02:47:34] start p2 cache 9 order [tick off] tokens 256 timed 300 rest 180 engine abab4b8f04e24673a4af79e6c4f5d85c | swap used 193.44M | load { 2.46 2.47 2.85 } | AC Power | thermal 1 of 1 clear
+[12-28 02:50:34] arm tick begin | swap used 193.44M | load { 1.78 2.32 2.73 } | AC Power | thermal 1 of 1 clear
+[12-28 02:57:54] arm tick exit 0 | swap used 193.44M | load { 1.68 2.11 2.45 } | AC Power | thermal 1 of 1 clear
+[12-28 03:00:54] arm off begin | swap used 193.44M | load { 2.70 2.23 2.43 } | AC Power | thermal 1 of 1 clear
+[12-28 03:09:48] arm off exit 0 | swap used 193.44M | load { 2.52 2.89 2.72 } | AC Power | thermal 1 of 1 clear
+[12-28 03:10:58] end | swap used 193.44M | load { 2.26 2.73 2.67 } | AC Power | thermal 1 of 1 clear
