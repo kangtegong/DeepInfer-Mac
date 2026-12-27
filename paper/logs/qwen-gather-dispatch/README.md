@@ -104,8 +104,8 @@ down-clocked. Beside such a process, at 0.6 GiB (second half of 24 steps):
 | nothing beside the engine (one run each) | 68.1 | 64.9 | 951 → 467 | 3.5 → 1.3 |
 | beside the waking process (4 runs as is, 3 on) | 72.7–79.7 | 71.9–80.4 | 1371–1404 → 1022–1070 | 4.6–5.3 → 1.6–2.1 |
 
-With the clock held the option is level with the engine as is, at a third of the GPU power. So what the M4 alone
-loses with the option is the clock policy of #39 and not the kernel.
+With the clock held the option is level with the engine as is, at a third of the GPU power: the weight copy
+counted above is then not a net loss.
 
 **Two Macs** (M4 rank 0, M1 rank 1, table 5; 14 steps, mean ± sd over n runs), committed file on both. `net` is stage
 time minus read wait. The option-on cells are one interleaved session; the as-is cells pool its three runs with the
