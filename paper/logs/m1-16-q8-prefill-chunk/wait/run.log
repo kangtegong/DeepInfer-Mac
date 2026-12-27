@@ -1,0 +1,7 @@
+[12-28 03:16:23] start server 029b0e004e58 | swap 193.44M | load { 2.14 2.62 2.65 } | AC Power
+[12-28 03:18:46] done default exit 0 | swap 193.44M | load { 2.45 2.52 2.60 } | AC Power
+[12-28 03:21:56] done 256 exit 0 | swap 193.44M | load { 2.59 2.65 2.64 } | AC Power
+[12-28 03:25:09] done 256 exit 0 | swap 193.44M | load { 3.54 2.85 2.70 } | AC Power
+[12-28 03:27:51] done default exit 0 | swap 193.44M | load { 2.69 2.73 2.67 } | AC Power
+[12-28 03:30:18] done alone-default exit 0 | swap 193.44M | load { 2.56 2.85 2.74 } | AC Power
+[12-28 03:33:27] done alone-256 exit 0 | swap 193.44M | load { 2.50 2.64 2.66 } | AC Power
