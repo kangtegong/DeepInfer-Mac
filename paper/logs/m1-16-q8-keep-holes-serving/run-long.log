@@ -1,0 +1,5 @@
+[12-28 03:37:44] start main 4f81793 (export) engine 65afe4eebefb | swap 193.44M | load { 2.15 2.54 2.62 } | AC Power
+[12-28 03:39:07] done off exit 0 | swap 193.44M | load { 2.39 2.51 2.59 } | AC Power
+[12-28 03:40:49] done on exit 0 | swap 193.44M | load { 2.58 2.49 2.57 } | AC Power
+[12-28 03:42:32] done on exit 0 | swap 193.44M | load { 2.93 2.61 2.60 } | AC Power
+[12-28 03:44:15] done off exit 0 | swap 193.44M | load { 2.16 2.39 2.51 } | AC Power
