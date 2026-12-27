@@ -1,0 +1,3 @@
+[12-28 03:11:34] start f99a0a4 (export) | indexer b19643736024 | Apple M1 macOS 15.6.1 | AC Power | swap used 193.44M | load { 2.18 2.65 2.64 }
+[12-28 03:13:44] run1 exit 0 | AC Power | swap used 193.44M | load { 3.13 2.85 2.72 }
+[12-28 03:15:53] run2 exit 0 | AC Power | swap used 193.44M | load { 2.26 2.69 2.68 }
