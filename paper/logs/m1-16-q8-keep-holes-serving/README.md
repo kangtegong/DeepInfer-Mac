@@ -22,16 +22,18 @@ order unset, 1, 1, unset.
 | 128 / 48 / 64 | unset | 25.27, 25.18 | 53.3 | 54.6 | 0 | 267.7 |
 | 128 / 48 / 64 | 1 | 25.30, 25.46 | 0 | 0 | 97.0 | 256.7 |
 
-- The guard says yes at the departure and at the refill in every run with the option, and neither copies: the
-  four new requests take the four inactive rows. Unset, the same two rebinds copy 54.9 MB (64-step KV) and
-  107.9 MB (128-step KV), in 53–160 ms against 17–19 ms with the option.
+- With the option the guard says yes when the four rows leave, in every run, and nothing is copied. The four new
+  requests then take the four inactive rows, also without a copy (the rows are one run again, so the guard is
+  not consulted there). Unset, the same two rebinds copy 54.9 MB (64-step KV) and 107.9 MB (128-step KV), in
+  53–160 ms against 17–19 ms with the option.
 - When the wave drains, the option copies once where the default copies nothing. After the four refills have
   left (third yes), the next departure leaves 11 of 16 rows live in more than four runs, under the guard's 75 %
   occupancy, so the rows are compacted (33.7 MB; 97.0 MB at a 192-step KV). In the default path the
   compaction at the first departure left the surviving rows contiguous, so the later departures leave at most
   two runs and copy nothing.
 - Over the whole exchange the option copies 37 % fewer KV bytes with the short budgets and 4 % fewer with the
-  long ones. The rate does not differ beyond the spread of an arm's two runs (15.4–15.7 and 25.2–25.5 tok/s): all rebinds
+  long ones (of the long totals, 158.0 MB is the KV growing in time from 64 to 192 steps, outside `rebind` and
+  the same in both arms). The rate does not differ beyond the spread of an arm's two runs (15.4–15.7 and 25.2–25.5 tok/s): all rebinds
   of a run take 0.1–0.25 s of a 24 s or 78 s exchange.
 - `peak_contiguous_kv_bytes` is the same in both arms (56.6 MB, 169.9 MB), MLX peak memory 5.01 and 5.07 GiB in
   both, swap in use did not change, and the 20 responses of a run have the same text in all four runs of a budget.
