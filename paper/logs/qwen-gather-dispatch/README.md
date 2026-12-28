@@ -86,7 +86,8 @@ copy is evaluated on its own before its launch. Greedy, 24 steps, mean of steps 
 | 0.6 | 0 / 6.8 / 214.2 | 3,121 | 8.28 | 0.41 | 0 | 3.69, 3.83 | 3.93, 4.09 |
 | 4 | 0 / 3.3 / 217.6 | 3,162 | 8.39 | 0.42 | 0 | 2.10, 2.11 | 2.32, 2.37 |
 
-No decode pair is repeated; 27 pairs are, in the prefill of the 16 prompts. Almost every launch takes the gathered
+No pair is repeated in steps 1–23; 27 are, in two launches before the end of step 0 (the prefill of the 16 prompts
+and the first step). Almost every launch takes the gathered
 branch: a step copies 8.3–8.4 GB of expert weights (2,654,208 B a slot over the three projections) in about 215
 gathers, and that takes 0.41–0.42 s, 20 GB/s. The step is 0.10–0.40 s longer with the option at 0.6 GiB and
 0.21–0.27 s longer at 4 GiB. So on this Mac the weight copy costs as much as the whole slowdown or more, and the

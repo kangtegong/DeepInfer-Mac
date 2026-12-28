@@ -80,7 +80,7 @@ for r in runs:
           f"{gb(w['gathered_weight_bytes']):.1f} | {secs} | {w['repeated_launches']} | {w['repeated_pairs_added']} |")
 first = [r["window"]["per_step"][0] for r in runs if r["window"].get("per_step")]
 if first:
-    print(f"\nThe repeated pairs are all before the end of step 0 (the prefill): {[x['repeated_pairs_added'] for x in first]} in the runs with per-step counts.")
+    print(f"\nThe repeated pairs are all before the end of step 0 (the prefill and the first step): {[x['repeated_pairs_added'] for x in first]} in the runs with per-step counts.")
 
 print("\n### 4. Generated tokens (greedy; 16 prompts × 16 copies, 24 steps)\n")
 groups = {}

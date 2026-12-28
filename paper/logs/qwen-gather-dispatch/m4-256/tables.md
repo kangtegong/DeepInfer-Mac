@@ -35,7 +35,7 @@
 | T01 | 0.6 | 2,555,904 | 21 / 340 / 5,193 | 200.6 | 10.08 | 2 | 27 |
 | T02 | 4 | 2,555,904 | 0 / 268 / 5,286 | 204.2 | 9.55 | 2 | 27 |
 
-The repeated pairs are all before the end of step 0 (the prefill): [27, 27] in the runs with per-step counts.
+The repeated pairs are all before the end of step 0 (the prefill and the first step): [27, 27] in the runs with per-step counts.
 
 ### 4. Generated tokens (greedy; 16 prompts × 16 copies, 24 steps)
 
