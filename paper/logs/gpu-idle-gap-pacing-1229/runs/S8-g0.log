@@ -1,0 +1,4 @@
+1798481585.179 [single] step  0/4:  2.86s (  89.4 tok/s) | SSD 7.07 GB (wait 1.53s) | peak 2.57 GiB
+1798481587.867 [single] step  1/4:  2.69s (  95.2 tok/s) | SSD 6.30 GB (wait 1.44s) | peak 2.57 GiB
+1798481590.704 [single] step  2/4:  2.84s (  90.2 tok/s) | SSD 6.91 GB (wait 1.54s) | peak 2.57 GiB
+1798481593.613 [single] step  3/4:  2.91s (  88.0 tok/s) | SSD 7.23 GB (wait 1.58s) | peak 2.57 GiB
