@@ -54,8 +54,8 @@ for r in runs:
 
 print("\n### 2. What the option launches in a decode step (mean of steps 12-23; a step is 48 layers x 2,048 pairs = 98,304 pairs)\n")
 print("| run | cache GiB | launches: as is / view / gathered | pairs in gathered launches | distinct slots gathered | weight GB gathered "
-      "| s in the gathers | GB per s | pairs added by repeating | s per step: unset | on | this run |")
-print("|---|---:|---|---:|---:|---:|---:|---:|---:|---|---|---:|")
+      "| s waiting in `mx.eval` of the gathers | pairs added by repeating | s per step: unset | on | this run |")
+print("|---|---:|---|---:|---:|---:|---:|---:|---|---|---:|")
 for r in runs:
     ps = r["window"].get("per_step")
     if not ps:
@@ -65,11 +65,13 @@ for r in runs:
     other = lambda mode: " / ".join(f"{half(x):.2f}" for x in runs if x["mode"] == mode and x["cache"] == r["cache"])
     print(f"| {r['id']} | {r['cache']:g} | {m('as_is_launches'):.1f} / {m('view_launches'):.1f} / {m('gathered_launches'):.1f} | "
           f"{100 * m('gathered_pairs') / m('pairs'):.1f}% | {m('gathered_slots'):,.0f} | {gb(m('gathered_weight_bytes')):.2f} | "
-          f"{m('gather_eval_s'):.3f} | {gb(m('gathered_weight_bytes')) / m('gather_eval_s'):.0f} | {sum(x['repeated_pairs_added'] for x in ps[1:])} | "
+          f"{m('gather_eval_s'):.3f} | {sum(x['repeated_pairs_added'] for x in ps[1:])} | "
           f"{other('off')} | {other('on')} | {half(r):.2f} |")
 
+print("\nThe `mx.eval` wait also covers whatever the GPU had queued before the gathers, so it is not the time of the copy "
+      "alone and does not give the speed of either kernel (see `bench/` for the kernel alone).")
 print("\n### 3. Whole run (the prefill of the 16 prompts and the 24 steps)\n")
-print("| run | cache GiB | pairs | launches: as is / view / gathered | weight GB gathered | s in the gathers | launches with repeated pairs | pairs added by repeating |")
+print("| run | cache GiB | pairs | launches: as is / view / gathered | weight GB gathered | s waiting in `mx.eval` of the gathers | launches with repeated pairs | pairs added by repeating |")
 print("|---|---:|---:|---|---:|---:|---:|---:|")
 for r in runs:
     w = r["window"]

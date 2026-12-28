@@ -1,0 +1,128 @@
+### main f22774e, option unset
+flag='' contiguous: ['run', 'run', 'run', 'run', 'run', 'run', 'run']
+expert-major: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+half interleaved: ['run', 'run', 'run', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 9076
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+random: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+pairs of layers: ['none', 'none', 'none', 'none', 'none', 'none', 'run']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10597
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+4 CASES DIFFER
+
+### PR head before the fix (bc31fe9), DEEPINFER_QWEN_GATHER_WINDOW=1
+flag='1' contiguous: ['run', 'run', 'run', 'run', 'run', 'run', 'run']
+expert-major: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 7, logit elements differing 27404
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 6, logit elements differing 26648
+   96 x 2: token IDs differing 6, logit elements differing 38472
+half interleaved: ['run', 'run', 'run', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 5, logit elements differing 24127
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 9076
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 4, logit elements differing 23497
+   96 x 2: token IDs differing 4, logit elements differing 33589
+random: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 7, logit elements differing 27404
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 6, logit elements differing 26648
+   96 x 2: token IDs differing 6, logit elements differing 38472
+pairs of layers: ['none', 'none', 'none', 'none', 'none', 'none', 'run']
+   70 x 3 (wide decode): token IDs differing 3, logit elements differing 27332
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10597
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 8, logit elements differing 26799
+   96 x 2: token IDs differing 6, logit elements differing 38463
+16 CASES DIFFER
+
+### this revision (555601a), DEEPINFER_QWEN_GATHER_WINDOW=1
+flag='1' contiguous: ['run', 'run', 'run', 'run', 'run', 'run', 'run']
+expert-major: ['compact', 'compact', 'compact', 'compact', 'compact', 'compact', 'compact']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 0
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+half interleaved: ['run', 'run', 'run', 'compact', 'compact', 'compact', 'compact']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 0
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+random: ['compact', 'compact', 'compact', 'compact', 'compact', 'compact', 'compact']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 0
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+pairs of layers: ['compact', 'compact', 'compact', 'compact', 'compact', 'compact', 'run']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 0
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+ALL EQUAL TO CONTIGUOUS
+
+### this revision (555601a), option unset
+flag='' contiguous: ['run', 'run', 'run', 'run', 'run', 'run', 'run']
+expert-major: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+half interleaved: ['run', 'run', 'run', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 0, logit elements differing 9076
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+random: ['none', 'none', 'none', 'none', 'none', 'none', 'none']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10584
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+pairs of layers: ['none', 'none', 'none', 'none', 'none', 'none', 'run']
+   70 x 3 (wide decode): token IDs differing 0, logit elements differing 0
+   8 x 30 (wide flat prefill): token IDs differing 0, logit elements differing 0
+   17 x 4: token IDs differing 1, logit elements differing 10597
+   3,5,7 ragged: token IDs differing 0, logit elements differing 0
+   70 x 20 (streamed prefill, wide decode): token IDs differing 0, logit elements differing 0
+   96 x 2: token IDs differing 0, logit elements differing 0
+4 CASES DIFFER
+

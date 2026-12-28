@@ -17,14 +17,16 @@
 
 ### 2. What the option launches in a decode step (mean of steps 12-23; a step is 48 layers x 2,048 pairs = 98,304 pairs)
 
-| run | cache GiB | launches: as is / view / gathered | pairs in gathered launches | distinct slots gathered | weight GB gathered | s in the gathers | GB per s | pairs added by repeating | s per step: unset | on | this run |
-|---|---:|---|---:|---:|---:|---:|---:|---:|---|---|---:|
-| S01 | 0.6 | 0.0 / 6.8 / 214.2 | 98.1% | 3,121 | 8.28 | 0.412 | 20 | 0 | 3.69 / 3.83 | 4.09 / 3.93 | 4.09 |
-| S02 | 4 | 0.0 / 3.3 / 217.6 | 99.9% | 3,162 | 8.39 | 0.421 | 20 | 0 | 2.11 / 2.10 | 2.32 / 2.37 | 2.25 |
+| run | cache GiB | launches: as is / view / gathered | pairs in gathered launches | distinct slots gathered | weight GB gathered | s waiting in `mx.eval` of the gathers | pairs added by repeating | s per step: unset | on | this run |
+|---|---:|---|---:|---:|---:|---:|---:|---|---|---:|
+| S01 | 0.6 | 0.0 / 6.8 / 214.2 | 98.1% | 3,121 | 8.28 | 0.412 | 0 | 3.69 / 3.83 | 4.09 / 3.93 | 4.09 |
+| S02 | 4 | 0.0 / 3.3 / 217.6 | 99.9% | 3,162 | 8.39 | 0.421 | 0 | 2.11 / 2.10 | 2.32 / 2.37 | 2.25 |
+
+The `mx.eval` wait also covers whatever the GPU had queued before the gathers, so it is not the time of the copy alone and does not give the speed of either kernel (see `bench/` for the kernel alone).
 
 ### 3. Whole run (the prefill of the 16 prompts and the 24 steps)
 
-| run | cache GiB | pairs | launches: as is / view / gathered | weight GB gathered | s in the gathers | launches with repeated pairs | pairs added by repeating |
+| run | cache GiB | pairs | launches: as is / view / gathered | weight GB gathered | s waiting in `mx.eval` of the gathers | launches with repeated pairs | pairs added by repeating |
 |---|---:|---:|---|---:|---:|---:|---:|
 | P02 | 0.6 | 2,555,904 | 21 / 340 / 5,193 | 200.6 | – | 2 | 27 |
 | P03 | 4 | 2,555,904 | 0 / 268 / 5,286 | 204.2 | – | 2 | 27 |
