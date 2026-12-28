@@ -35,8 +35,11 @@ order unset, 1, 1, unset.
   long ones (of the long totals, 158.0 MB is the KV growing in time from 64 to 192 steps, outside `rebind` and
   the same in both arms). The rate does not differ beyond the spread of an arm's two runs (15.4–15.7 and 25.2–25.5 tok/s): all rebinds
   of a run take 0.1–0.25 s of a 24 s or 78 s exchange.
-- `peak_contiguous_kv_bytes` is the same in both arms (56.6 MB, 169.9 MB), MLX peak memory 5.01 and 5.07 GiB in
-  both, swap in use did not change, and the 20 responses of a run have the same text in all four runs of a budget.
+- `peak_contiguous_kv_bytes` is the same in both arms (56.6 MB, 169.9 MB). MLX peak memory is the same in the four
+  short runs (5,384,083,268 B) and 7.09 MB higher with the option in the long runs: 5,447,950,564 B in both runs
+  against 5,440,865,272 and 5,440,848,968 B (all four print as 5.07 GiB; corrected December 28, an earlier revision
+  called them the same). Swap in use did not change, and the 20 responses of a run have the same text in all four
+  runs of a budget.
 
 ## Files
 
